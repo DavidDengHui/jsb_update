@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.0",
-          "date": "2026-12-12T03:33:00+08:00",
-          "localizedDescription": "更新源改为 GitHub 源，支持自定义源与三大平台直下。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/aux/jsb_ios_aux_v2.9.0.ipa",
-          "size": 263712,
+          "version": "2.9.1",
+          "date": "2026-12-12T03:40:00+08:00",
+          "localizedDescription": "更新源改为 GitHub 源，支持自定义源与三大平台直下；辅助工具安装包移至 native 发布位。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.1.ipa",
+          "size": 263731,
           "minOSVersion": "15.0"
         }
       ]
@@ -70,9 +70,9 @@
       "build": 111,
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
-    "aux": {
-      "version": "2.9.0",
-      "file": "jsb_ios_aux_v2.9.0.ipa"
+    "native": {
+      "version": "2.9.1",
+      "file": "jsb_ios_native_v2.9.1.ipa"
     }
   },
   "news": [
