@@ -1,0 +1,88 @@
+{
+  "name": "记事本",
+  "identifier": "com.daviddh.jsb.source",
+  "subtitle": "记事本 · 苹果 / 安卓 / 鸿蒙",
+  "description": "记事本全平台安装包的自建更新源。iOS 两个 App 可直接在 SideStore / AltStore 中添加本源安装与更新；安卓、鸿蒙的安装包地址同样记录在本文件里。",
+  "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
+  "headerURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/aux.png",
+  "website": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update",
+  "tintColor": "#1B6FF0",
+  "featuredApps": [
+    "com.fuzhou.news.notepad"
+  ],
+  "apps": [
+    {
+      "name": "记事本",
+      "bundleIdentifier": "com.fuzhou.news.notepad",
+      "developerName": "邓晖",
+      "subtitle": "苹果版 1.1.1",
+      "localizedDescription": "记事本 iOS 版，版本号与安卓、鸿蒙完全一致（1.1.1 / 111），内置完整网页资源，离线可用。",
+      "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
+      "tintColor": "#E8443A",
+      "category": "productivity",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-12T03:33:00+08:00",
+          "localizedDescription": "版本号与安卓对齐为 1.1.1（111）。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/ios/jsb_ios_v1.1.1.111.ipa",
+          "size": 1731328,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "记事本辅助",
+      "bundleIdentifier": "com.fuzhou.news.notepad.native",
+      "developerName": "邓晖",
+      "subtitle": "头条列表与数据统计",
+      "localizedDescription": "记事本的原生辅助工具：头条列表、详情录入、数据统计与队内排行，支持从本源自检更新，也可自定义源地址。",
+      "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/aux.png",
+      "tintColor": "#1B6FF0",
+      "category": "productivity",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-12-12T03:33:00+08:00",
+          "localizedDescription": "更新源改为 GitHub 源，支持自定义源与三大平台直下。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/aux/jsb_ios_aux_v2.9.0.ipa",
+          "size": 263712,
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
+  "userInfo": {
+    "android": {
+      "version": "1.1.1",
+      "versionCode": 111,
+      "file": "jsb_android_v1.1.1.111.apk",
+      "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/android/jsb_android_v1.1.1.111.apk"
+    },
+    "harmony": {
+      "version": "1.0.1",
+      "versionCode": 1000101,
+      "file": "entry-default-signed.hap",
+      "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/hmos/entry-default-signed.hap"
+    },
+    "ios": {
+      "version": "1.1.1",
+      "build": 111,
+      "file": "jsb_ios_v1.1.1.111.ipa"
+    },
+    "aux": {
+      "version": "2.9.0",
+      "file": "jsb_ios_aux_v2.9.0.ipa"
+    }
+  },
+  "news": [
+    {
+      "title": "源已上线",
+      "identifier": "launch",
+      "caption": "苹果版记事本版本号已与安卓对齐为 1.1.1",
+      "date": "2026-12-12T03:35:00+08:00",
+      "tintColor": "#1B6FF0",
+      "notify": true
+    }
+  ]
+}
