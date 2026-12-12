@@ -62,8 +62,8 @@
     "android": {
       "version": "1.1.1",
       "versionCode": 111,
-      "file": "jsb_android_v1.1.1.111_20260703.apk",
-      "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/android/jsb_android_v1.1.1.111_20260703.apk"
+      "file": "jsb_v1.1.1.111.20260703092112_release_signed_20260704_011317.apk",
+      "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/android/jsb_v1.1.1.111.20260703092112_release_signed_20260704_011317.apk"
     },
     "harmony": {
       "version": "1.0.1",
