@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.10",
-          "date": "2026-12-12T14:25:00+08:00",
-          "localizedDescription": "移除 TrollStore 误跳放大器的选项，仅保留三条可探测的直装通道。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.10.ipa",
-          "size": 265644,
+          "version": "2.9.11",
+          "date": "2026-12-12T14:35:00+08:00",
+          "localizedDescription": "修复 2.9.9/2.9.10 的 Info.plist 为空导致装不上的问题。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.11.ipa",
+          "size": 266766,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.10"
+    "native": "2.9.11"
   },
   "platforms": {
     "android": {
@@ -84,16 +84,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.10",
-      "file": "jsb_ios_native_v2.9.10.ipa"
+      "version": "2.9.11",
+      "file": "jsb_ios_native_v2.9.11.ipa"
     }
   },
   "news": [
     {
-      "title": "辅助工具 2.9.10",
-      "identifier": "v2-9-10",
-      "caption": "去掉 TrollStore 选项，不再误跳放大器",
-      "date": "2026-12-12T14:25:00+08:00",
+      "title": "辅助工具 2.9.11",
+      "identifier": "v2-9-11",
+      "caption": "修复 Info.plist 为空导致的安装失败",
+      "date": "2026-12-12T14:35:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
