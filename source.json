@@ -89,10 +89,10 @@
   },
   "news": [
     {
-      "title": "辅助工具 2.9.3",
-      "identifier": "v2-9-3",
-      "caption": "新增应用截图，源结构修复，SideStore 可直接添加本源",
-      "date": "2026-12-12T13:00:00+08:00",
+      "title": "辅助工具 2.9.4",
+      "identifier": "v2-9-4",
+      "caption": "应用截图已加入详情页；记事本更新弹窗只保留三个平台安装包",
+      "date": "2026-12-12T13:10:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
