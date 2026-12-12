@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.24",
+          "version": "2.9.26",
           "date": "2026-12-12T15:40:00+08:00",
           "localizedDescription": "权限弹窗改为列表 + 底部独立区域：蓝底胶囊按钮「打开系统权限设置」固定在面板最下方不再压住列表，按钮下附一行说明（LC 内会复制 LiveContainer 名称，粘贴到设置搜索框即可）。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.24.ipa",
-          "size": 283573,
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.26.ipa",
+          "size": 288864,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.24"
+    "native": "2.9.26"
   },
   "platforms": {
     "android": {
@@ -84,26 +84,26 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.24",
-      "file": "jsb_ios_native_v2.9.24.ipa"
+      "version": "2.9.26",
+      "file": "jsb_ios_native_v2.9.26.ipa"
     }
   },
   "news": [
     {
-      "title": "记事本助手 2.9.24",
-      "identifier": "v2-9-24",
-      "caption": "去掉内置的苹果版下载卡片，消息通知角标把源公告的未读也算进来",
-      "body": "<p>消息通知里内置的那条「苹果版 vX 下载安装」已删除，列表现在只有官方通知和辅助工具自己发布的公告。</p><p>「我的 → 消息通知」右侧重新显示未读条数，官方未读与源公告的未读合并统计，读过的源公告不再计数。</p><p>源里的公告固定两条：最新版助手、最新版记事本。</p>",
-      "date": "2026-12-12T17:50:00+08:00",
+      "title": "消息通知与内容详情改版上线通知",
+      "identifier": "v2-9-26",
+      "caption": "上线内容：消息通知接入更新源公告，消息详情改为原生图文排版并支持图片缩放",
+      "body": "<p>上线内容:消息通知接入更新源公告，消息详情改为原生图文排版，正文图片支持点击放大与双指缩放。</p><p>适用对象:已安装记事本助手 2.9.26 及以上版本的用户。</p><p>非适用对象:低版本用户可先在「设置 → 检查更新」升级，再体验新的排版与图片预览。</p><p>操作方式:打开「我的 → 消息通知」查看公告；正文图片点一下全屏查看，双指缩放、双击放大，右上角「完成」返回。</p><p>注意事项:正文图片首次加载会显示占位并缓存到本地，之后打开直接出图；缓存可在「设置 → 清除缓存」里清理。</p>",
+      "date": "2026-12-12T18:10:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
     },
     {
-      "title": "记事本 1.1.1",
+      "title": "记事本三端版本同步上线通知",
       "identifier": "v1-1-1",
-      "caption": "苹果版 / 安卓版 / 鸿蒙版 1.1.1 已上线，侧载安装即可",
-      "body": "<p>苹果版与安卓版、鸿蒙版的版本号保持一致，当前均为 1.1.1。</p><p>苹果版安装包为侧载包，下载后导入 LiveContainer / SideStore 安装，桌面显示为「记事本」；安卓版与鸿蒙版在「设置 → 检查更新」里获取。</p>",
+      "caption": "上线内容：苹果版、安卓版、鸿蒙版统一到 1.1.1",
+      "body": "<p>上线内容:苹果版、安卓版、鸿蒙版的版本号保持一致，当前均为 1.1.1。</p><p>适用对象:需要在手机端使用记事本，且已持有平台账号的用户。</p><p>非适用对象:已是最新版本、功能使用正常的用户无需重复安装。</p><p>操作方式:苹果版为侧载包，下载后导入 LiveContainer 或 SideStore 安装，桌面显示为「记事本」；安卓版与鸿蒙版在「设置 → 检查更新」里获取最新安装包。</p><p>注意事项:苹果版安装完成后，若打开时提示无法验证，请到「设置」中允许该应用的访问权限，即可正常使用。</p>",
       "date": "2026-12-11T09:00:00+08:00",
       "tintColor": "#E8443A",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
