@@ -96,8 +96,9 @@
       "body": "<img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png\"><p>上线内容:记事本助手原生版正式上线，头条列表、数据统计、我的三页全部本地实现，打开即用，不再等待网页加载。</p><p>功能一览:头条列表支持全部、评论、点赞、分享四类筛选，可搜索标题、复制链接、一键分享；统计页给出累计积分、全站人数、全站排名、中队排名、头条完成率、今日战报与计数分类；我的页可看消息通知、我的反馈、到期提醒，并带清理缓存。</p><p>适用对象:iPhone 与 iPad（iOS 15 及以上），想更快打开、更清楚看数据的记事本用户。</p><p>操作方式:在本更新源里找到「记事本助手」，点获取并安装；首次打开按提示允许相册权限即可正常使用。</p><p>注意事项:正文与公告里的图片第一次打开会显示占位并缓存到本地，之后直接出图；需要清理时在「设置 → 清除缓存」里处理。下方为实际界面截图，点开可放大查看。</p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/news-ui.jpg\">",
       "date": "2026-12-12T18:40:00+08:00",
       "tintColor": "#1B6FF0",
-      "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
-      "notify": true
+      "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news-16x9.png",
+      "notify": true,
+      "appID": "com.fuzhou.news.notepad.native"
     },
     {
       "title": "苹果版上线通知",
@@ -107,7 +108,8 @@
       "date": "2026-12-11T09:00:00+08:00",
       "tintColor": "#E8443A",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
-      "notify": false
+      "notify": false,
+      "appID": "com.fuzhou.news.notepad"
     }
   ]
 }
