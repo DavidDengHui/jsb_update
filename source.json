@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.26",
-          "date": "2026-12-12T15:40:00+08:00",
-          "localizedDescription": "权限弹窗改为列表 + 底部独立区域：蓝底胶囊按钮「打开系统权限设置」固定在面板最下方不再压住列表，按钮下附一行说明（LC 内会复制 LiveContainer 名称，粘贴到设置搜索框即可）。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.26.ipa",
-          "size": 288864,
+          "version": "2.9.27",
+          "date": "2026-12-12T18:40:00+08:00",
+          "localizedDescription": "设置里的版本行改为「助手版本」；正文连续两个以上换行自动压成一行，公告排版更紧凑；消息详情支持公告头图与界面截图，点开可放大。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.27.ipa",
+          "size": 289185,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.26"
+    "native": "2.9.27"
   },
   "platforms": {
     "android": {
@@ -84,26 +84,26 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.26",
-      "file": "jsb_ios_native_v2.9.26.ipa"
+      "version": "2.9.27",
+      "file": "jsb_ios_native_v2.9.27.ipa"
     }
   },
   "news": [
     {
-      "title": "消息通知与内容详情改版上线通知",
-      "identifier": "v2-9-26",
-      "caption": "上线内容：消息通知接入更新源公告，消息详情改为原生图文排版并支持图片缩放",
-      "body": "<p>上线内容:消息通知接入更新源公告，消息详情改为原生图文排版，正文图片支持点击放大与双指缩放。</p><p>适用对象:已安装记事本助手 2.9.26 及以上版本的用户。</p><p>非适用对象:低版本用户可先在「设置 → 检查更新」升级，再体验新的排版与图片预览。</p><p>操作方式:打开「我的 → 消息通知」查看公告；正文图片点一下全屏查看，双指缩放、双击放大，右上角「完成」返回。</p><p>注意事项:正文图片首次加载会显示占位并缓存到本地，之后打开直接出图；缓存可在「设置 → 清除缓存」里清理。</p>",
-      "date": "2026-12-12T18:10:00+08:00",
+      "title": "记事本助手上线通知",
+      "identifier": "v2-9-27",
+      "caption": "上线内容：原生版记事本助手正式上线，头条 / 统计 / 我的 三页全部本地实现",
+      "body": "<img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png\"><p>上线内容:记事本助手原生版正式上线，头条列表、数据统计、我的三页全部本地实现，打开即用，不再等待网页加载。</p><p>功能一览:头条列表支持全部、评论、点赞、分享四类筛选，可搜索标题、复制链接、一键分享；统计页给出累计积分、全站人数、全站排名、中队排名、头条完成率、今日战报与计数分类；我的页可看消息通知、我的反馈、到期提醒，并带清理缓存。</p><p>适用对象:iPhone 与 iPad（iOS 15 及以上），想更快打开、更清楚看数据的记事本用户。</p><p>操作方式:在本更新源里找到「记事本助手」，点获取并安装；首次打开按提示允许相册权限即可正常使用。</p><p>注意事项:正文与公告里的图片第一次打开会显示占位并缓存到本地，之后直接出图；需要清理时在「设置 → 清除缓存」里处理。下方为实际界面截图，点开可放大查看。</p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/news-ui.jpg\">",
+      "date": "2026-12-12T18:40:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
     },
     {
-      "title": "记事本三端版本同步上线通知",
+      "title": "苹果版上线通知",
       "identifier": "v1-1-1",
-      "caption": "上线内容：苹果版、安卓版、鸿蒙版统一到 1.1.1",
-      "body": "<p>上线内容:苹果版、安卓版、鸿蒙版的版本号保持一致，当前均为 1.1.1。</p><p>适用对象:需要在手机端使用记事本，且已持有平台账号的用户。</p><p>非适用对象:已是最新版本、功能使用正常的用户无需重复安装。</p><p>操作方式:苹果版为侧载包，下载后导入 LiveContainer 或 SideStore 安装，桌面显示为「记事本」；安卓版与鸿蒙版在「设置 → 检查更新」里获取最新安装包。</p><p>注意事项:苹果版安装完成后，若打开时提示无法验证，请到「设置」中允许该应用的访问权限，即可正常使用。</p>",
+      "caption": "上线内容：记事本苹果版 1.1.1 侧载包，内置完整网页资源，离线可用",
+      "body": "<p>上线内容:记事本苹果版 1.1.1 侧载包已上线，网页资源全部内置，安装后断网也能正常打开。</p><p>适用对象:iPhone 与 iPad（iOS 15 及以上），已装好 SideStore、LiveContainer 或 AltStore 的用户。</p><p>非适用对象:安卓与鸿蒙用户无需关注本条，继续使用各自的版本即可。</p><p>操作方式:第一步，在本更新源找到「记事本」点获取，把 ipa 下载下来；第二步，在 SideStore、LiveContainer 或 AltStore 里选择这个 ipa 安装，弹窗中点「安装」，等桌面出现「记事本」图标；第三步，首次打开若提示无法验证，先到「设置 → 通用 → VPN 与设备管理」信任对应描述文件，再回到桌面打开；第四步，登录原有账号即可，数据与安卓、鸿蒙一致。</p><p>注意事项:版本升级直接覆盖安装会保留登录状态；若提示签名过期，用 SideStore 刷新签名即可，不必卸载重装。</p>",
       "date": "2026-12-11T09:00:00+08:00",
       "tintColor": "#E8443A",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
