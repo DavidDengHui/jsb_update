@@ -36,17 +36,17 @@
       "bundleIdentifier": "com.fuzhou.news.notepad.native",
       "developerName": "DavidDengHui",
       "subtitle": "头条列表与数据统计",
-      "localizedDescription": "记事本的原生辅助工具：头条列表与筛选、一键分享与详情录入、数据统计与队内排行，也可从本源自检更新。截图依次为头条列表、统计、我的、筛选面板。",
+      "localizedDescription": "记事本的原生辅助工具：头条列表与筛选、一键分享、数据统计与队内排行；检查更新可直接调起 SideStore 安装。截图依次为头条、统计、我的、筛选面板、设置。",
       "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/aux.png",
       "tintColor": "#1B6FF0",
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.4",
-          "date": "2026-12-12T13:05:00+08:00",
-          "localizedDescription": "记事本更新弹窗只保留苹果/安卓/鸿蒙三个安装包，去掉辅助工具与更换更新源。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.4.ipa",
-          "size": 264486,
+          "version": "2.9.5",
+          "date": "2026-12-12T13:20:00+08:00",
+          "localizedDescription": "安装包弹窗改为标准 Alert；检查更新可直接调起 SideStore / AltStore 安装，装不了再退回浏览器。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.5.ipa",
+          "size": 264988,
           "minOSVersion": "15.0"
         }
       ],
@@ -54,7 +54,8 @@
         "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-1-toutiao.jpg",
         "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-2-tongji.jpg",
         "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-3-wode.jpg",
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-4-shaixuan.jpg"
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-4-shaixuan.jpg",
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-5-settings.jpg"
       ]
     }
   ],
@@ -62,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.4"
+    "native": "2.9.5"
   },
   "platforms": {
     "android": {
@@ -83,16 +84,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.4",
-      "file": "jsb_ios_native_v2.9.4.ipa"
+      "version": "2.9.5",
+      "file": "jsb_ios_native_v2.9.5.ipa"
     }
   },
   "news": [
     {
-      "title": "辅助工具 2.9.4",
-      "identifier": "v2-9-4",
-      "caption": "应用截图已加入详情页；记事本更新弹窗只保留三个平台安装包",
-      "date": "2026-12-12T13:10:00+08:00",
+      "title": "辅助工具 2.9.5",
+      "identifier": "v2-9-5",
+      "caption": "检查更新可直接调起 SideStore 安装；设置页截图已加入详情",
+      "date": "2026-12-12T13:20:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
