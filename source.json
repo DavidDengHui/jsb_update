@@ -14,7 +14,7 @@
     {
       "name": "记事本",
       "bundleIdentifier": "com.fuzhou.news.notepad",
-      "developerName": "邓晖",
+      "developerName": "DavidDengHui",
       "subtitle": "苹果版 1.1.1",
       "localizedDescription": "记事本 iOS 版，版本号与安卓、鸿蒙完全一致（1.1.1 / 111），内置完整网页资源，离线可用。",
       "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
@@ -34,7 +34,7 @@
     {
       "name": "记事本辅助",
       "bundleIdentifier": "com.fuzhou.news.notepad.native",
-      "developerName": "邓晖",
+      "developerName": "DavidDengHui",
       "subtitle": "头条列表与数据统计",
       "localizedDescription": "记事本的原生辅助工具：头条列表与筛选、一键分享与详情录入、数据统计与队内排行，也可从本源自检更新。截图依次为头条列表、统计、我的、筛选面板。",
       "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/aux.png",
