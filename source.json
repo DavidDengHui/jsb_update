@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.8",
-          "date": "2026-12-12T14:00:00+08:00",
-          "localizedDescription": "探测顺序 LiveContainer → SideStore → AltStore，多个时弹窗自选。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.8.ipa",
-          "size": 267042,
+          "version": "2.9.9",
+          "date": "2026-12-12T14:15:00+08:00",
+          "localizedDescription": "LiveContainer / SideStore / AltStore 均支持直装深链，按此顺序探测。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.9.ipa",
+          "size": 265812,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.8"
+    "native": "2.9.9"
   },
   "platforms": {
     "android": {
@@ -84,16 +84,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.8",
-      "file": "jsb_ios_native_v2.9.8.ipa"
+      "version": "2.9.9",
+      "file": "jsb_ios_native_v2.9.9.ipa"
     }
   },
   "news": [
     {
-      "title": "辅助工具 2.9.8",
-      "identifier": "v2-9-8",
-      "caption": "安装探测顺序 LiveContainer → SideStore → AltStore",
-      "date": "2026-12-12T14:00:00+08:00",
+      "title": "辅助工具 2.9.9",
+      "identifier": "v2-9-9",
+      "caption": "LiveContainer 也改成链接直装了",
+      "date": "2026-12-12T14:15:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
