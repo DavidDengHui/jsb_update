@@ -48,11 +48,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.31",
-          "date": "2026-12-13T01:40:00+08:00",
-          "localizedDescription": "加载浮窗改成更薄更透的液态玻璃：UltraThin 材质加一层白色微光，胶囊高 62、字号 17、菊花 24，观感接近系统液态玻璃。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.31.ipa",
-          "size": 289830,
+          "version": "2.9.32",
+          "date": "2026-12-13T01:45:00+08:00",
+          "localizedDescription": "加载浮窗改用系统液态玻璃材质 UIGlassEffect（iOS 26 原生），自动胶囊、自动明暗、自动通透，不再自设圆角描边底色。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.32.ipa",
+          "size": 289820,
           "minOSVersion": "15.0"
         }
       ],
@@ -69,7 +69,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.31"
+    "native": "2.9.32"
   },
   "platforms": {
     "android": {
@@ -90,8 +90,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.31",
-      "file": "jsb_ios_native_v2.9.31.ipa"
+      "version": "2.9.32",
+      "file": "jsb_ios_native_v2.9.32.ipa"
     }
   },
   "news": [
