@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.1",
-          "date": "2026-12-12T03:40:00+08:00",
-          "localizedDescription": "更新源改为 GitHub 源，支持自定义源与三大平台直下；辅助工具安装包移至 native 发布位。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.1.ipa",
-          "size": 263731,
+          "version": "2.9.2",
+          "date": "2026-12-12T12:45:00+08:00",
+          "localizedDescription": "设置页调整为「先更新源、后查版本」，下载项显示各平台真实版本号；安装包改用原始完整名称。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.2.ipa",
+          "size": 264687,
           "minOSVersion": "15.0"
         }
       ]
@@ -56,14 +56,14 @@
     "android": {
       "version": "1.1.1",
       "versionCode": 111,
-      "file": "jsb_android_v1.1.1.111.apk",
-      "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/android/jsb_android_v1.1.1.111.apk"
+      "file": "jsb_android_v1.1.1.111_20260703.apk",
+      "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/android/jsb_android_v1.1.1.111_20260703.apk"
     },
     "harmony": {
       "version": "1.0.1",
       "versionCode": 1000101,
-      "file": "entry-default-signed.hap",
-      "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/hmos/entry-default-signed.hap"
+      "file": "jsb_hmos_v1.0.1.1000101.hap",
+      "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/hmos/jsb_hmos_v1.0.1.1000101.hap"
     },
     "ios": {
       "version": "1.1.1",
@@ -71,8 +71,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.1",
-      "file": "jsb_ios_native_v2.9.1.ipa"
+      "version": "2.9.2",
+      "file": "jsb_ios_native_v2.9.2.ipa"
     }
   },
   "news": [
