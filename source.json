@@ -16,7 +16,7 @@
       "bundleIdentifier": "com.fuzhou.news.notepad",
       "developerName": "DavidDengHui",
       "subtitle": "苹果版 1.1.1",
-      "localizedDescription": "记事本 iOS 版，版本号与安卓、鸿蒙完全一致（1.1.1 / 111），内置完整网页资源，离线可用。",
+      "localizedDescription": "记事本 iOS 版：界面与操作和安卓版完全一致，零学习成本，原账号直接登录；内置完整网页资源，离线可用。",
       "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
       "tintColor": "#E8443A",
       "category": "productivity",
@@ -29,6 +29,12 @@
           "size": 1731328,
           "minOSVersion": "15.0"
         }
+      ],
+      "screenshots": [
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-1.jpg",
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-2.jpg",
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-3.jpg",
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-4.jpg"
       ]
     },
     {
@@ -103,8 +109,8 @@
     {
       "title": "苹果版上线通知",
       "identifier": "v1-1-1",
-      "caption": "上线内容：记事本苹果版 1.1.1 侧载包，内置完整网页资源，离线可用",
-      "body": "<p>上线内容:记事本苹果版 1.1.1 侧载包已上线，网页资源全部内置，安装后断网也能正常打开。</p><p>适用对象:iPhone 与 iPad（iOS 15 及以上），已装好 SideStore、LiveContainer 或 AltStore 的用户。</p><p>非适用对象:安卓与鸿蒙用户无需关注本条，继续使用各自的版本即可。</p><p>操作方式:第一步，在本更新源找到「记事本」点获取，把 ipa 下载下来；第二步，在 SideStore、LiveContainer 或 AltStore 里选择这个 ipa 安装，弹窗中点「安装」，等桌面出现「记事本」图标；第三步，首次打开若提示无法验证，先到「设置 → 通用 → VPN 与设备管理」信任对应描述文件，再回到桌面打开；第四步，登录原有账号即可，数据与安卓、鸿蒙一致。</p><p>注意事项:版本升级直接覆盖安装会保留登录状态；若提示签名过期，用 SideStore 刷新签名即可，不必卸载重装。</p>",
+      "caption": "上线内容：记事本苹果版 1.1.1 上线，界面与操作和安卓版完全一致，装上就能用",
+      "body": "<p>上线内容:记事本苹果版 1.1.1 侧载包已上线，界面与操作和安卓版完全一致——登录页、首页列表、菜单层级、按钮位置都是同一套，网页资源全部内置，断网也能打开。</p><p>零学习成本:以前在安卓上怎么用，换到苹果上还怎么用。两种登录方式的切换入口、发送验证码按钮、用户协议与隐私政策入口位置都没有变化，不用重新熟悉界面，登录原账号即可继续用。</p><p>适用对象:iPhone 与 iPad（iOS 15 及以上），已装好 SideStore、LiveContainer 或 AltStore 的用户；从安卓换机过来的用户可以直接上手。</p><p>非适用对象:安卓与鸿蒙用户无需关注本条，继续使用各自的版本即可。</p><p>操作方式:第一步，在本更新源找到「记事本」点获取，把 ipa 下载下来；第二步，在 SideStore、LiveContainer 或 AltStore 里选择这个 ipa 安装，弹窗中点「安装」，等桌面出现「记事本」图标；第三步，首次打开若提示无法验证，先到「设置 → 通用 → VPN 与设备管理」信任对应描述文件，再回到桌面打开；第四步，用原来的账号登录，数据与安卓、鸿蒙保持一致。</p><p>注意事项:版本升级直接覆盖安装会保留登录状态；若提示签名过期，用 SideStore 刷新签名即可，不必卸载重装。下方为实际界面截图，点开可放大查看。</p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-ui.jpg\">",
       "date": "2026-12-11T09:00:00+08:00",
       "tintColor": "#E8443A",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
