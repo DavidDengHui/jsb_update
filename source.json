@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.14",
-          "date": "2026-12-12T16:20:00+08:00",
-          "localizedDescription": "头条列表每条任务标注出处：专栏任务显示「专栏 · 专栏名」，其余显示 推荐 / 主场 / 时事 / 视频。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.14.ipa",
-          "size": 269746,
+          "version": "2.9.15",
+          "date": "2026-12-12T17:00:00+08:00",
+          "localizedDescription": "APP权限管理会先判断运行方式：真机安装跳本 App 设置页，LiveContainer 内运行跳 LC 设置页。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.15.ipa",
+          "size": 270212,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.14"
+    "native": "2.9.15"
   },
   "platforms": {
     "android": {
@@ -84,16 +84,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.14",
-      "file": "jsb_ios_native_v2.9.14.ipa"
+      "version": "2.9.15",
+      "file": "jsb_ios_native_v2.9.15.ipa"
     }
   },
   "news": [
     {
-      "title": "记事本助手 2.9.14",
-      "identifier": "v2-9-14",
-      "caption": "头条列表新增出处栏目标签，一眼看清是推荐还是某个专栏",
-      "date": "2026-12-12T16:20:00+08:00",
+      "title": "记事本助手 2.9.15",
+      "identifier": "v2-9-15",
+      "caption": "权限管理会认环境：真机进本 App，LiveContainer 内进 LC 设置",
+      "date": "2026-12-12T17:00:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
