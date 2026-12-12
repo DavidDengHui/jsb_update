@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.16",
-          "date": "2026-12-12T17:30:00+08:00",
-          "localizedDescription": "LiveContainer 内点权限管理，走 App-Prefs 直跳系统设置里 LiveContainer 的权限页。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.16.ipa",
-          "size": 270832,
+          "version": "2.9.17",
+          "date": "2026-12-12T15:10:00+08:00",
+          "localizedDescription": "LiveContainer 内点权限管理不再停在 App 列表：自动识别 LC 宿主包名，系统不允许直达时复制 LC 名称并打开设置搜索框，粘贴即可进入 LC 权限页。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.17.ipa",
+          "size": 271470,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.16"
+    "native": "2.9.17"
   },
   "platforms": {
     "android": {
@@ -84,16 +84,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.16",
-      "file": "jsb_ios_native_v2.9.16.ipa"
+      "version": "2.9.17",
+      "file": "jsb_ios_native_v2.9.17.ipa"
     }
   },
   "news": [
     {
-      "title": "记事本助手 2.9.16",
-      "identifier": "v2-9-16",
-      "caption": "LC 内权限管理直达 LiveContainer 的权限页",
-      "date": "2026-12-12T17:30:00+08:00",
+      "title": "记事本助手 2.9.17",
+      "identifier": "v2-9-17",
+      "caption": "LC 内权限管理自动定位 LiveContainer 权限页",
+      "date": "2026-12-12T15:10:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
