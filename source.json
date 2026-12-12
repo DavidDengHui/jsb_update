@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.20",
-          "date": "2026-12-12T15:25:00+08:00",
-          "localizedDescription": "「APP 权限管理」改成一个权限弹窗：通知、相册、面容 ID 逐项显示状态，点未授权的就地申请，底部按钮直达系统权限设置。LC 内通知显示「由 LC 管理」并跳宿主设置。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.20.ipa",
-          "size": 275413,
+          "version": "2.9.21",
+          "date": "2026-12-12T15:40:00+08:00",
+          "localizedDescription": "权限弹窗改为列表 + 底部独立区域：蓝底胶囊按钮「打开系统权限设置」固定在面板最下方不再压住列表，按钮下附一行说明（LC 内会复制 LiveContainer 名称，粘贴到设置搜索框即可）。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.21.ipa",
+          "size": 277250,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.20"
+    "native": "2.9.21"
   },
   "platforms": {
     "android": {
@@ -84,16 +84,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.20",
-      "file": "jsb_ios_native_v2.9.20.ipa"
+      "version": "2.9.21",
+      "file": "jsb_ios_native_v2.9.21.ipa"
     }
   },
   "news": [
     {
-      "title": "记事本助手 2.9.20",
-      "identifier": "v2-9-20",
-      "caption": "APP 权限管理改为权限弹窗，底部可跳系统设置",
-      "date": "2026-12-12T15:25:00+08:00",
+      "title": "记事本助手 2.9.21",
+      "identifier": "v2-9-21",
+      "caption": "权限弹窗底部按钮改为蓝底胶囊，修复重叠",
+      "date": "2026-12-12T15:40:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
