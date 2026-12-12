@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.5",
-          "date": "2026-12-12T13:20:00+08:00",
-          "localizedDescription": "安装包弹窗改为标准 Alert；检查更新可直接调起 SideStore / AltStore 安装，装不了再退回浏览器。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.5.ipa",
-          "size": 264988,
+          "version": "2.9.6",
+          "date": "2026-12-12T13:35:00+08:00",
+          "localizedDescription": "更新时可选择 SideStore、AltStore、LiveContainer、TrollStore 或浏览器下载。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.6.ipa",
+          "size": 266982,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.5"
+    "native": "2.9.6"
   },
   "platforms": {
     "android": {
@@ -84,16 +84,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.5",
-      "file": "jsb_ios_native_v2.9.5.ipa"
+      "version": "2.9.6",
+      "file": "jsb_ios_native_v2.9.6.ipa"
     }
   },
   "news": [
     {
-      "title": "辅助工具 2.9.5",
-      "identifier": "v2-9-5",
-      "caption": "检查更新可直接调起 SideStore 安装；设置页截图已加入详情",
-      "date": "2026-12-12T13:20:00+08:00",
+      "title": "辅助工具 2.9.6",
+      "identifier": "v2-9-6",
+      "caption": "安装方式可选 SideStore / AltStore / LiveContainer / TrollStore",
+      "date": "2026-12-12T13:35:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
