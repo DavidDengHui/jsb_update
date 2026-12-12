@@ -36,7 +36,7 @@
       "bundleIdentifier": "com.fuzhou.news.notepad.native",
       "developerName": "邓晖",
       "subtitle": "头条列表与数据统计",
-      "localizedDescription": "记事本的原生辅助工具：头条列表、详情录入、数据统计与队内排行，支持从本源自检更新，也可自定义源地址。",
+      "localizedDescription": "记事本的原生辅助工具：头条列表与筛选、一键分享与详情录入、数据统计与队内排行，也可从本源自检更新。截图依次为头条列表、统计、我的、筛选面板。",
       "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/aux.png",
       "tintColor": "#1B6FF0",
       "category": "productivity",
@@ -49,6 +49,12 @@
           "size": 264815,
           "minOSVersion": "15.0"
         }
+      ],
+      "screenshots": [
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-1-toutiao.jpg",
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-2-tongji.jpg",
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-3-wode.jpg",
+        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-4-shaixuan.jpg"
       ]
     }
   ],
@@ -83,11 +89,12 @@
   },
   "news": [
     {
-      "title": "源格式修复",
-      "identifier": "fix-userinfo",
-      "caption": "userInfo 改为纯字符串，平台信息移到 platforms，SideStore 现在可以直接添加本源",
-      "date": "2026-12-12T12:50:00+08:00",
+      "title": "辅助工具 2.9.3",
+      "identifier": "v2-9-3",
+      "caption": "新增应用截图，源结构修复，SideStore 可直接添加本源",
+      "date": "2026-12-12T13:00:00+08:00",
       "tintColor": "#1B6FF0",
+      "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
     }
   ]
