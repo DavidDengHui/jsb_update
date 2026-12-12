@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.3",
-          "date": "2026-12-12T12:50:00+08:00",
-          "localizedDescription": "源格式改为 SideStore 可解码的结构，平台版本信息移到 platforms 字段。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.3.ipa",
-          "size": 264815,
+          "version": "2.9.4",
+          "date": "2026-12-12T13:05:00+08:00",
+          "localizedDescription": "记事本更新弹窗只保留苹果/安卓/鸿蒙三个安装包，去掉辅助工具与更换更新源。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.4.ipa",
+          "size": 264486,
           "minOSVersion": "15.0"
         }
       ],
@@ -62,7 +62,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.3"
+    "native": "2.9.4"
   },
   "platforms": {
     "android": {
@@ -83,8 +83,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.3",
-      "file": "jsb_ios_native_v2.9.3.ipa"
+      "version": "2.9.4",
+      "file": "jsb_ios_native_v2.9.4.ipa"
     }
   },
   "news": [
