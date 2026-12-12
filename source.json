@@ -2,7 +2,7 @@
   "name": "记事本",
   "identifier": "com.daviddh.jsb.source",
   "subtitle": "记事本 · 苹果 / 安卓 / 鸿蒙",
-  "description": "记事本全平台安装包的自建更新源。iOS 两个 App 可直接在 SideStore / AltStore 中添加本源安装与更新；安卓、鸿蒙的安装包地址同样记录在本文件里。",
+  "description": "记事本全平台安装包的自建更新源。iOS 两个 App 可直接在 SideStore / AltStore 中添加本源安装与更新；安卓、鸿蒙的安装包地址记录在本文件的 platforms 字段里。",
   "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
   "headerURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/aux.png",
   "website": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update",
@@ -42,17 +42,23 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.2",
-          "date": "2026-12-12T12:45:00+08:00",
-          "localizedDescription": "设置页调整为「先更新源、后查版本」，下载项显示各平台真实版本号；安装包改用原始完整名称。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.2.ipa",
-          "size": 264687,
+          "version": "2.9.3",
+          "date": "2026-12-12T12:50:00+08:00",
+          "localizedDescription": "源格式改为 SideStore 可解码的结构，平台版本信息移到 platforms 字段。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.3.ipa",
+          "size": 264815,
           "minOSVersion": "15.0"
         }
       ]
     }
   ],
   "userInfo": {
+    "android": "1.1.1 (111)",
+    "harmony": "1.0.1 (1000101)",
+    "ios": "1.1.1 (111)",
+    "native": "2.9.3"
+  },
+  "platforms": {
     "android": {
       "version": "1.1.1",
       "versionCode": 111,
@@ -71,16 +77,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.2",
-      "file": "jsb_ios_native_v2.9.2.ipa"
+      "version": "2.9.3",
+      "file": "jsb_ios_native_v2.9.3.ipa"
     }
   },
   "news": [
     {
-      "title": "源已上线",
-      "identifier": "launch",
-      "caption": "苹果版记事本版本号已与安卓对齐为 1.1.1",
-      "date": "2026-12-12T03:35:00+08:00",
+      "title": "源格式修复",
+      "identifier": "fix-userinfo",
+      "caption": "userInfo 改为纯字符串，平台信息移到 platforms，SideStore 现在可以直接添加本源",
+      "date": "2026-12-12T12:50:00+08:00",
       "tintColor": "#1B6FF0",
       "notify": true
     }
