@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.11",
-          "date": "2026-12-12T14:35:00+08:00",
-          "localizedDescription": "修复 2.9.9/2.9.10 的 Info.plist 为空导致装不上的问题。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.11.ipa",
-          "size": 266766,
+          "version": "2.9.12",
+          "date": "2026-12-12T14:50:00+08:00",
+          "localizedDescription": "保存更新源后可一键加进侧载工具源，支持记住选择。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.12.ipa",
+          "size": 268547,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.11"
+    "native": "2.9.12"
   },
   "platforms": {
     "android": {
@@ -84,16 +84,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.11",
-      "file": "jsb_ios_native_v2.9.11.ipa"
+      "version": "2.9.12",
+      "file": "jsb_ios_native_v2.9.12.ipa"
     }
   },
   "news": [
     {
-      "title": "辅助工具 2.9.11",
-      "identifier": "v2-9-11",
-      "caption": "修复 Info.plist 为空导致的安装失败",
-      "date": "2026-12-12T14:35:00+08:00",
+      "title": "辅助工具 2.9.12",
+      "identifier": "v2-9-12",
+      "caption": "更新源可一键加进侧载工具的源列表",
+      "date": "2026-12-12T14:50:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
