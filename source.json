@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.18",
-          "date": "2026-12-12T15:12:00+08:00",
-          "localizedDescription": "新增「权限自检」浮窗：通知、相册、相机、麦克风、面容 ID 逐项显示授权状态，未授权的点一下就地申请；已拒绝的直达设置。LC 内申请的权限记在 LiveContainer 名下。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.18.ipa",
-          "size": 275628,
+          "version": "2.9.19",
+          "date": "2026-12-12T15:15:00+08:00",
+          "localizedDescription": "权限自检只保留真正用到的三项：通知、相册、面容 ID。移除相机/麦克风相关的代码、UsageDescription 声明与 AVFoundation 引用，App 不再申请任何用不到的权限。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.19.ipa",
+          "size": 274305,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.18"
+    "native": "2.9.19"
   },
   "platforms": {
     "android": {
@@ -84,16 +84,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.18",
-      "file": "jsb_ios_native_v2.9.18.ipa"
+      "version": "2.9.19",
+      "file": "jsb_ios_native_v2.9.19.ipa"
     }
   },
   "news": [
     {
-      "title": "记事本助手 2.9.18",
-      "identifier": "v2-9-18",
-      "caption": "新增权限自检浮窗，逐项检查与授权",
-      "date": "2026-12-12T15:12:00+08:00",
+      "title": "记事本助手 2.9.19",
+      "identifier": "v2-9-19",
+      "caption": "权限自检精简为通知/相册/面容 ID 三项",
+      "date": "2026-12-12T15:15:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
