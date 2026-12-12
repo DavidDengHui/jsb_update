@@ -32,7 +32,7 @@
       ]
     },
     {
-      "name": "记事本辅助",
+      "name": "记事本助手",
       "bundleIdentifier": "com.fuzhou.news.notepad.native",
       "developerName": "DavidDengHui",
       "subtitle": "头条列表与数据统计",
@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.12",
-          "date": "2026-12-12T14:50:00+08:00",
-          "localizedDescription": "保存更新源后可一键加进侧载工具源，支持记住选择。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.12.ipa",
-          "size": 268547,
+          "version": "2.9.13",
+          "date": "2026-12-12T15:05:00+08:00",
+          "localizedDescription": "更名为记事本助手；更新源可一键加进侧载工具源。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.13.ipa",
+          "size": 268511,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.12"
+    "native": "2.9.13"
   },
   "platforms": {
     "android": {
@@ -84,16 +84,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.12",
-      "file": "jsb_ios_native_v2.9.12.ipa"
+      "version": "2.9.13",
+      "file": "jsb_ios_native_v2.9.13.ipa"
     }
   },
   "news": [
     {
-      "title": "辅助工具 2.9.12",
-      "identifier": "v2-9-12",
-      "caption": "更新源可一键加进侧载工具的源列表",
-      "date": "2026-12-12T14:50:00+08:00",
+      "title": "记事本助手 2.9.13",
+      "identifier": "v2-9-13",
+      "caption": "更名为记事本助手，包名不变可直接覆盖升级",
+      "date": "2026-12-12T15:05:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png",
       "notify": true
