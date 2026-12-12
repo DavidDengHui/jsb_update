@@ -42,11 +42,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.28",
-          "date": "2026-12-12T18:25:00+08:00",
-          "localizedDescription": "看图页背景改为系统毛玻璃，透出背后正文，浅色偏白、深色偏黑；图片仍可双指缩放与双击放大。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.28.ipa",
-          "size": 289271,
+          "version": "2.9.29",
+          "date": "2026-12-12T18:45:00+08:00",
+          "localizedDescription": "源公告详情改为本地渲染：头图、日期、多段正文与截图全部显示，图片可点开放大；打开后正确记为已读，未读数会减少。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.29.ipa",
+          "size": 289622,
           "minOSVersion": "15.0"
         }
       ],
@@ -63,7 +63,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.28"
+    "native": "2.9.29"
   },
   "platforms": {
     "android": {
@@ -84,8 +84,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.28",
-      "file": "jsb_ios_native_v2.9.28.ipa"
+      "version": "2.9.29",
+      "file": "jsb_ios_native_v2.9.29.ipa"
     }
   },
   "news": [
