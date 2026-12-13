@@ -163,24 +163,23 @@
     sub.textContent = p.label + "版 " + p.ver;
 
     var sameDevice = onDevice[cur];
-    if (!anyKnown) {
-      banner.className = "banner blue";
-      banner.textContent = "这是电脑浏览器。下面三个按钮对应三个平台的安装包，也可以直接扫右侧二维码用手机打开。";
-    } else if (sameDevice) {
+    if (sameDevice) {
       banner.className = p.bannerClass;
       banner.textContent = p.banner;
+    } else if (cur === "harmony") {
+      banner.className = "banner";
+      banner.textContent = "当前不是鸿蒙设备。可以直接下载 HAP 安装包（最新 1.0.3，标准命名），拿到鸿蒙手机上安装；在鸿蒙手机上打开本页才会自动唤起安装。";
+    } else if (!anyKnown) {
+      banner.className = "banner blue";
+      banner.textContent = "这是电脑浏览器。下面三个按钮对应三个平台的安装包，也可以直接扫右侧二维码用手机打开。";
     } else {
       banner.className = "banner";
       banner.textContent = "当前不是" + p.label + "设备。下面是" + p.label + "版安装包，请发到" + p.label + "手机上打开本页。";
     }
 
-    main.textContent = p.btn;
-    main.removeAttribute("download");
-    if (cur === "harmony" && !isHarmony) main.setAttribute("href", "#");
-    else {
-      main.setAttribute("href", p.url);
-      main.setAttribute("download", p.file);
-    }
+    main.textContent = cur === "harmony" && !isHarmony ? "下载 HAP" : p.btn;
+    main.setAttribute("href", p.url);
+    main.setAttribute("download", p.file);
 
     steps.innerHTML = p.steps.map(function (s, i) {
       return "<li><b>" + (i + 1) + "</b>" + s + "</li>";
@@ -200,8 +199,8 @@
 
   main.addEventListener("click", function (e) {
     if (cur === "harmony") {
+      if (!isHarmony) { toast("开始下载 HAP 安装包…", 2200); return; }
       e.preventDefault();
-      if (!isHarmony) { toast("鸿蒙包要在鸿蒙手机上装，请把本页发到那台手机", 2800); return; }
       toast("正在唤起系统安装器…", 3000);
       location.href = P.harmony.deeplink;
       setTimeout(function () { toast("若没反应，请用华为浏览器打开本页再点一次", 3200); }, 2600);
