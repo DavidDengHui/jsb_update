@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.49",
+          "date": "2026-12-13T15:50:00+08:00",
+          "localizedDescription": "鸿蒙入口改为固定直达页（?p=harmony），安装引导改成一键安装；安装包面板版本号同步 1.0.3。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.49.ipa",
+          "size": 298542,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.48",
           "date": "2026-12-13T15:16:00+08:00",
           "localizedDescription": "鸿蒙安装引导改为官方通道优先，说明 hap 直接下载无法唤起安装器。",
@@ -86,62 +94,6 @@
           "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.44.ipa",
           "size": 297718,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.9.43",
-          "date": "2026-12-13T09:56:00+08:00",
-          "localizedDescription": "反代节点扩到 7 条：gh-proxy 官方 gh-proxy.org / v4 / v6 / cdn 四节点，加 gh-proxy.com、ghfast.top、ghproxy.net。",
-          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.43.ipa",
-          "size": 295563,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.9.42",
-          "date": "2026-12-13T09:52:00+08:00",
-          "localizedDescription": "更新源地址改为 GitHub 原始地址，访问时自动并发直连 + 4 条反代线路；旧的反代地址偏好自动作废。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.42.ipa",
-          "size": 295556,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.9.41",
-          "date": "2026-12-13T09:38:00+08:00",
-          "localizedDescription": "通知详情不再重复标题；新增导语、小标题、列表项排版样式，源站通知改为苹果官网式行文。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.41.ipa",
-          "size": 295434,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.9.40",
-          "date": "2026-12-13T09:32:00+08:00",
-          "localizedDescription": "更新检查改多线路自动切换（gh-proxy 主域 / ghfast / gh-proxy.com / GitHub 直连）并显示每条线路的失败原因，支持一键重试；安装包面板在源连不上时明确提示。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.40.ipa",
-          "size": 294743,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.9.39",
-          "date": "2026-12-13T09:24:00+08:00",
-          "localizedDescription": "分享过程支持取消：单条分享与一键分享的浮窗都带「取消」按钮，点了立即中断后续、按钮恢复可用。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.39.ipa",
-          "size": 293850,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.9.38",
-          "date": "2026-12-13T09:16:00+08:00",
-          "localizedDescription": "筛选面板重做：上方时间范围恢复胶囊横排（自动换行、选中实心蓝），下方标签改为独立标签云，滚动不重叠不裁切；自定义区间仍是系统日期选择器。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.38.ipa",
-          "size": 292565,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.9.37",
-          "date": "2026-12-13T02:52:00+08:00",
-          "localizedDescription": "选图改用系统 PHPicker：点开秒出、支持多选；反馈缩略图点按放大、长按删除。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.37.ipa",
-          "size": 290920,
-          "minOSVersion": "15.0"
         }
       ],
       "screenshots": [
@@ -167,10 +119,14 @@
       "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/android/jsb_v1.1.1.111.20260703092112_release_signed_20260704_011317.apk"
     },
     "harmony": {
-      "version": "1.0.1",
-      "url": "https://daviddenghui.github.io/jsb_update/",
+      "version": "1.0.3",
+      "url": "https://daviddenghui.github.io/jsb_update/?p=harmony",
       "install": "web",
-      "file": "jsb_hmos_v1.0.1.1000101.hap"
+      "file": "jsb_hmos_v1.0.3.1000103.hap",
+      "versionCode": 1000103,
+      "size": 5461026,
+      "hap": "https://daviddenghui.github.io/jsb_update/jsb_hmos_v1.0.3.1000103.hap",
+      "manifest": "https://daviddenghui.github.io/jsb_update/manifest.json5"
     },
     "ios": {
       "version": "1.1.1",
@@ -178,8 +134,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.48",
-      "file": "jsb_ios_native_v2.9.48.ipa"
+      "version": "2.9.49",
+      "file": "jsb_ios_native_v2.9.49.ipa"
     }
   },
   "news": [

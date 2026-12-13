@@ -140,7 +140,14 @@
   var isAndroid = /Android/i.test(ua);
   var isIOS = /iPhone|iPad|iPod/i.test(ua);
 
-  var cur = isHarmony ? "harmony" : isAndroid ? "android" : isIOS ? "ios" : "harmony";
+  // 地址栏可强制指定平台：?p=harmony / ?p=android / ?p=ios
+  var qp = new URLSearchParams(location.search);
+  var want = (qp.get("p") || qp.get("platform") || "").toLowerCase();
+  var forced = /harmony|hmos|hap/.test(want) ? "harmony"
+             : /android|apk/.test(want) ? "android"
+             : /ios|ipa|iphone/.test(want) ? "ios" : "";
+
+  var cur = forced || (isHarmony ? "harmony" : isAndroid ? "android" : isIOS ? "ios" : "harmony");
   var onDevice = { harmony: isHarmony, android: isAndroid, ios: isIOS };
   var anyKnown = isHarmony || isAndroid || isIOS;
 
@@ -163,19 +170,24 @@
     sub.textContent = p.label + "版 " + p.ver;
 
     var sameDevice = onDevice[cur];
+    var txt, cls;
     if (sameDevice) {
-      banner.className = p.bannerClass;
-      banner.textContent = p.banner;
+      cls = p.bannerClass; txt = p.banner;
     } else if (cur === "harmony") {
-      banner.className = "banner";
-      banner.textContent = "当前不是鸿蒙设备。可以直接下载 HAP 安装包（最新 1.0.3，标准命名），拿到鸿蒙手机上安装；在鸿蒙手机上打开本页才会自动唤起安装。";
+      cls = "banner";
+      txt = "当前不是鸿蒙设备。可以直接下载 HAP 安装包（最新 1.0.3，标准命名），拿到鸿蒙手机上安装；在鸿蒙手机上打开本页才会自动唤起安装。";
     } else if (!anyKnown) {
-      banner.className = "banner blue";
-      banner.textContent = "这是电脑浏览器。下面三个按钮对应三个平台的安装包，也可以直接扫右侧二维码用手机打开。";
+      cls = "banner blue";
+      txt = "这是电脑浏览器。下面三个按钮对应三个平台的安装包，也可以直接扫右侧二维码用手机打开。";
     } else {
-      banner.className = "banner";
-      banner.textContent = "当前不是" + p.label + "设备。下面是" + p.label + "版安装包，请发到" + p.label + "手机上打开本页。";
+      cls = "banner";
+      txt = "当前不是" + p.label + "设备。下面是" + p.label + "版安装包，请发到" + p.label + "手机上打开本页。";
     }
+    if (forced) {
+      txt = "链接已指定" + p.label + "版，任何设备打开都是这个界面。" + (sameDevice ? "" : txt);
+    }
+    banner.className = cls;
+    banner.textContent = txt;
 
     main.textContent = cur === "harmony" && !isHarmony ? "下载 HAP" : p.btn;
     main.setAttribute("href", p.url);
@@ -187,12 +199,19 @@
     foot.textContent = p.foot;
   }
 
+  function setURL(k) {
+    try {
+      var u = k ? CANON + "?p=" + k : CANON;
+      if (location.href !== u) history.replaceState(null, "", u);
+    } catch (e) {}
+  }
+
   render();
-  try { if (location.href !== CANON) history.replaceState(null, "", CANON); } catch (e) {}
+  setURL(forced);
 
   ["harmony", "android", "ios"].forEach(function (k) {
     $("t-" + k).addEventListener("click", function () {
-      cur = k; render();
+      cur = k; forced = ""; render(); setURL("");
       toast("已切换到" + P[k].label + "版");
     });
   });
