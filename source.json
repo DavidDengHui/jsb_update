@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.43",
+          "date": "2026-12-13T09:56:00+08:00",
+          "localizedDescription": "反代节点扩到 7 条：gh-proxy 官方 gh-proxy.org / v4 / v6 / cdn 四节点，加 gh-proxy.com、ghfast.top、ghproxy.net。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.43.ipa",
+          "size": 295563,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.42",
           "date": "2026-12-13T09:52:00+08:00",
           "localizedDescription": "更新源地址改为 GitHub 原始地址，访问时自动并发直连 + 4 条反代线路；旧的反代地址偏好自动作废。",
@@ -109,7 +117,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.42"
+    "native": "2.9.43"
   },
   "platforms": {
     "android": {
@@ -130,8 +138,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.42",
-      "file": "jsb_ios_native_v2.9.42.ipa"
+      "version": "2.9.43",
+      "file": "jsb_ios_native_v2.9.43.ipa"
     }
   },
   "news": [
