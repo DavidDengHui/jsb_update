@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f5f7">
+<title>记事本 · 鸿蒙版</title>
+<style>
+  :root{color-scheme:light dark}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:22px;
+       background:#f5f5f7;color:#1d1d1f;
+       font:16px/1.55 -apple-system,BlinkMacSystemFont,"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+  .card{width:100%;max-width:420px;background:#fff;border-radius:22px;padding:26px 22px 22px;
+        box-shadow:0 1px 3px rgba(0,0,0,.05),0 14px 40px rgba(0,0,0,.07)}
+  .head{display:flex;align-items:center;gap:14px}
+  .icon{width:64px;height:64px;border-radius:16px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+        background:linear-gradient(160deg,#3b82f6,#1d4ed8);color:#fff;font-size:28px;font-weight:600}
+  h1{margin:0;font-size:22px;font-weight:600;letter-spacing:-.2px}
+  .sub{margin:4px 0 0;font-size:13px;color:#8a8a8e}
+  .banner{margin:18px 0 0;padding:12px 14px;border-radius:12px;font-size:13px;line-height:1.5;
+          background:#fff7e6;color:#8a5a00}
+  .banner.ok{background:#e8f5ec;color:#1d6b34}
+  .btn{display:flex;align-items:center;justify-content:center;width:100%;height:52px;margin-top:18px;border:0;
+       border-radius:999px;background:#0a84ff;color:#fff;font-size:17px;font-weight:600;text-decoration:none}
+  .btn:active{opacity:.85}
+  .btn.ghost{background:#f1f1f3;color:#0a84ff;font-weight:500;font-size:15px;height:46px;margin-top:0}
+  .row{display:flex;gap:10px;margin-top:10px}
+  .steps{margin:20px 0 0;padding:0;list-style:none;font-size:13.5px;color:#3c3c43}
+  .steps li{position:relative;padding-left:24px;margin-top:9px}
+  .steps li b{position:absolute;left:0;top:1px;width:17px;height:17px;border-radius:50%;background:#e8eefc;color:#0a6cff;
+              font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center}
+  .foot{margin-top:20px;padding-top:16px;border-top:1px solid #ececef;font-size:12px;color:#a1a1a6;line-height:1.6}
+  @media (prefers-color-scheme:dark){
+    body{background:#000;color:#f5f5f7}
+    .card{background:#1c1c1e;box-shadow:none}
+    .sub,.foot{color:#8e8e93}
+    .banner{background:#2c2413;color:#f0c469}
+    .banner.ok{background:#12251a;color:#6fd08c}
+    .btn.ghost{background:#2c2c2e;color:#4d9bff}
+    .steps{color:#c7c7cc}
+    .steps li b{background:#233252;color:#4d9bff}
+    .foot{border-top-color:#2c2c2e}
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="head">
+    <div class="icon">记</div>
+    <div>
+      <h1>记事本</h1>
+      <p class="sub">鸿蒙版 v1.0.1 · 5.36 MB</p>
+    </div>
+  </div>
+
+  <div class="banner" id="banner">正在识别当前设备…</div>
+
+  <a class="btn" id="main" href="#">正在准备…</a>
+
+  <div class="row">
+    <a class="btn ghost" id="alt" href="#">换一条线路</a>
+    <a class="btn ghost" id="copy" href="javascript:void 0">复制链接</a>
+  </div>
+
+  <ul class="steps" id="steps" hidden>
+    <li><b>1</b>点上面的按钮，浏览器开始下载安装包</li>
+    <li><b>2</b>下载完成后系统弹出「是否允许安装应用」，点【安装】</li>
+    <li><b>3</b>首次打开若提示无法运行，去【设置 → 企业应用管理】允许一次</li>
+  </ul>
+
+  <p class="foot" id="foot">本安装包仅支持鸿蒙 5.0（HarmonyOS NEXT）及以上设备。</p>
+</div>
+
+<script>
+(function () {
+  var DIRECT = "https://github.com/DavidDengHui/jsb_update/releases/download/hmos/jsb_hmos_v1.0.1.1000101.hap";
+  var LINES = [
+    "https://gh-proxy.org/" + DIRECT,
+    "https://ghfast.top/" + DIRECT,
+    "https://ghproxy.net/" + DIRECT,
+    "https://cdn.gh-proxy.org/" + DIRECT,
+    DIRECT
+  ];
+
+  var ua = navigator.userAgent || "";
+  var isHarmony = /HarmonyOS|OpenHarmony|ArkWeb|HuaweiBrowser/i.test(ua);
+  var isIOS = /iPhone|iPad|iPod/i.test(ua);
+
+  var $ = function (id) { return document.getElementById(id); };
+  var banner = $("banner"), main = $("main"), alt = $("alt"), copy = $("copy"), steps = $("steps"), foot = $("foot");
+
+  var idx = 0;
+  function apply() {
+    main.href = LINES[idx % LINES.length];
+    main.setAttribute("download", "");
+    main.textContent = isHarmony ? "立即安装" : "下载安装包（.hap）";
+  }
+  apply();
+
+  if (isHarmony) {
+    banner.className = "banner ok";
+    banner.textContent = "已识别为鸿蒙设备，点下面的按钮即可安装。";
+    steps.hidden = false;
+    foot.textContent = "不需要电脑，也不用侧载器；安装包直接从更新源分发。";
+  } else {
+    banner.className = "banner";
+    banner.textContent = isIOS
+      ? "当前是 iPhone / iPad，装不了鸿蒙包。请把本页链接发到鸿蒙手机的浏览器打开。"
+      : "当前不是鸿蒙浏览器。可以下载安装包，但只有鸿蒙 5.0 及以上设备才能安装。";
+  }
+
+  alt.addEventListener("click", function (e) { e.preventDefault(); idx++; apply(); });
+
+  copy.addEventListener("click", function (e) {
+    e.preventDefault();
+    var text = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { copy.textContent = "已复制"; });
+    } else {
+      var t = document.createElement("textarea");
+      t.value = text; document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); copy.textContent = "已复制"; } catch (err) {}
+      document.body.removeChild(t);
+    }
+    setTimeout(function () { copy.textContent = "复制链接"; }, 1600);
+  });
+})();
+</script>
+</body>
+</html>
