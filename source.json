@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.41",
+          "date": "2026-12-13T09:38:00+08:00",
+          "localizedDescription": "通知详情不再重复标题；新增导语、小标题、列表项排版样式，源站通知改为苹果官网式行文。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.41.ipa",
+          "size": 295434,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.40",
           "date": "2026-12-13T09:32:00+08:00",
           "localizedDescription": "更新检查改多线路自动切换（gh-proxy 主域 / ghfast / gh-proxy.com / GitHub 直连）并显示每条线路的失败原因，支持一键重试；安装包面板在源连不上时明确提示。",
@@ -93,7 +101,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.40"
+    "native": "2.9.41"
   },
   "platforms": {
     "android": {
@@ -114,16 +122,16 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.40",
-      "file": "jsb_ios_native_v2.9.40.ipa"
+      "version": "2.9.41",
+      "file": "jsb_ios_native_v2.9.41.ipa"
     }
   },
   "news": [
     {
       "title": "记事本助手上线通知",
       "identifier": "v2-9-27",
-      "caption": "上线内容：原生版记事本助手正式上线，头条 / 统计 / 我的 三页全部本地实现",
-      "body": "<img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news.png\"><p>上线内容:记事本助手原生版正式上线，头条列表、数据统计、我的三页全部本地实现，打开即用，不再等待网页加载。</p><p>功能一览:头条列表支持全部、评论、点赞、分享四类筛选，可搜索标题、复制链接、一键分享；统计页给出累计积分、全站人数、全站排名、中队排名、头条完成率、今日战报与计数分类；我的页可看消息通知、我的反馈、到期提醒，并带清理缓存。</p><p>适用对象:iPhone 与 iPad（iOS 15 及以上），想更快打开、更清楚看数据的记事本用户。</p><p>操作方式:在本更新源里找到「记事本助手」，点获取并安装；首次打开按提示允许相册权限即可正常使用。</p><p>注意事项:正文与公告里的图片第一次打开会显示占位并缓存到本地，之后直接出图；需要清理时在「设置 → 清除缓存」里处理。下方为实际界面截图，点开可放大查看。</p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/news-ui.jpg\">",
+      "caption": "原生版记事本助手正式上线：三页本地渲染，点开就有内容。",
+      "body": "<div class=\"nb-lead\">原生版记事本助手今天上线。头条、统计、我的三页全部在本地渲染，<b>点开就有内容</b>，不再等网页加载。</div><div class=\"nb-h2\">头条</div><div class=\"nb-item\">全部、评论、点赞、分享四类筛选，支持搜索标题、复制链接；<b>一键分享可随时取消</b>。</div><div class=\"nb-h2\">统计</div><div class=\"nb-item\">累计积分、全站人数、全站排名、中队排名、头条完成率、今日战报与计数分类。</div><div class=\"nb-h2\">我的</div><div class=\"nb-item\">消息通知、我的反馈、到期提醒，并带清理缓存。</div><div class=\"nb-h2\">安装</div><div class=\"nb-item\">在本更新源找到「记事本助手」，点获取安装；首次打开允许相册权限即可使用。</div><div class=\"nb-h2\">提醒</div><div class=\"nb-item\">正文与公告里的图片首次打开先显示占位，缓存后直接出图；需要清理时到「设置 → 清除缓存」。</div><div class=\"nb-item\">下方为实际界面截图，点开可放大查看。</div><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/news-ui.jpg\">",
       "date": "2026-12-12T18:40:00+08:00",
       "tintColor": "#1B6FF0",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news-16x9.png",
@@ -133,8 +141,8 @@
     {
       "title": "苹果版上线通知",
       "identifier": "v1-1-1",
-      "caption": "上线内容：记事本苹果版 1.1.1 上线，界面与操作和安卓版完全一致，装上就能用",
-      "body": "<p>上线内容:记事本苹果版 1.1.1 侧载包已上线，界面与操作和安卓版完全一致——登录页、首页列表、菜单层级、按钮位置都是同一套，网页资源全部内置，断网也能打开。</p><p>零学习成本:以前在安卓上怎么用，换到苹果上还怎么用。两种登录方式的切换入口、发送验证码按钮、用户协议与隐私政策入口位置都没有变化，不用重新熟悉界面，登录原账号即可继续用。</p><p>适用对象:iPhone 与 iPad（iOS 15 及以上），已装好 SideStore、LiveContainer 或 AltStore 的用户；从安卓换机过来的用户可以直接上手。</p><p>非适用对象:安卓与鸿蒙用户无需关注本条，继续使用各自的版本即可。</p><p>操作方式:第一步，在本更新源找到「记事本」点获取，把 ipa 下载下来；第二步，在 SideStore、LiveContainer 或 AltStore 里选择这个 ipa 安装，弹窗中点「安装」，等桌面出现「记事本」图标；第三步，首次打开若提示无法验证，先到「设置 → 通用 → VPN 与设备管理」信任对应描述文件，再回到桌面打开；第四步，用原来的账号登录，数据与安卓、鸿蒙保持一致。</p><p>注意事项:版本升级直接覆盖安装会保留登录状态；若提示签名过期，用 SideStore 刷新签名即可，不必卸载重装。下方为实际界面截图，点开可放大查看。</p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-ui.jpg\">",
+      "caption": "记事本苹果版 1.1.1 已上线：界面与安卓一致，断网也能打开。",
+      "body": "<div class=\"nb-lead\">记事本苹果版 1.1.1 侧载包已上线。界面与操作和安卓版完全一致，网页资源全部内置，<b>断网也能打开</b>。</div><div class=\"nb-h2\">与安卓一致</div><div class=\"nb-item\">登录页、首页列表、菜单层级、按钮位置都是同一套；两种登录方式的切换入口、验证码按钮、协议与隐私入口位置都没变。用原账号登录即可继续使用。</div><div class=\"nb-h2\">适合谁</div><div class=\"nb-item\">iPhone 与 iPad（iOS 15 及以上），已装好 SideStore、LiveContainer 或 AltStore 的用户。</div><div class=\"nb-item\">安卓与鸿蒙用户无需关注本条，继续用各自的版本。</div><div class=\"nb-h2\">四步装好</div><div class=\"nb-item\">① 在本更新源找到「记事本」，点获取下载 ipa。</div><div class=\"nb-item\">② 在 SideStore / LiveContainer / AltStore 里选择该 ipa 安装，弹窗点「安装」，等桌面出现图标。</div><div class=\"nb-item\">③ 首次打开若提示无法验证，到「设置 → 通用 → VPN 与设备管理」信任描述文件。</div><div class=\"nb-item\">④ 用原账号登录，数据与安卓、鸿蒙保持一致。</div><div class=\"nb-h2\">升级与签名</div><div class=\"nb-item\">覆盖安装会保留登录状态；提示签名过期时用 SideStore 刷新签名即可，<b>不必卸载重装</b>。</div><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-ui.jpg\">",
       "date": "2026-12-11T09:00:00+08:00",
       "tintColor": "#E8443A",
       "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
