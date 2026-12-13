@@ -77,21 +77,14 @@
     <div class="icon">记</div>
     <div>
       <h1>记事本</h1>
-      <p class="sub">鸿蒙版 v1.0.1 · 5.36 MB</p>
+      <p class="sub">鸿蒙版 v1.0.3 · 5.46 MB</p>
     </div>
   </div>
 
   <div class="banner" id="banner">正在识别当前设备…</div>
 
   <a class="btn" id="main" href="#">正在准备…</a>
-
-  <div class="linewrap">
-    <span class="dot wait" id="dot"></span>
-    <span class="linetext" id="linetext">正在测速，挑选最快线路…</span>
-  </div>
-
   <div class="row">
-    <a class="btn ghost" id="alt" href="#">换一条线路</a>
     <a class="btn ghost" id="copy" href="javascript:void 0">复制链接</a>
   </div>
 
@@ -103,8 +96,8 @@
   </div>
 
   <ul class="steps" id="steps" hidden>
-    <li><b>1</b>点【官方通道安装】，按页面提示填一次手机号/编号</li>
-    <li><b>2</b>点【下载】，系统弹出「是否允许安装应用」时点【安装】</li>
+    <li><b>1</b>点【一键安装】，系统直接弹出安装器（不走浏览器下载）</li>
+    <li><b>2</b>弹窗里点【安装】，回桌面等图标亮起</li>
     <li><b>3</b>首次打开若提示无法运行，去【设置 → 企业应用管理】允许一次</li>
   </ul>
 
@@ -116,134 +109,70 @@
 <script>
 (function () {
   var CANON = "https://daviddenghui.github.io/jsb_update/";
+  var MANIFEST = CANON + "manifest.json5";
+  var DEEPLINK = "store://enterprise/manifest?url=" + MANIFEST;
+  var HAP = CANON + "harmony.hap";
   var OFFICIAL = "https://ndst.tmsweb.cn/download/DownloadApp";
-  var DIRECT = "https://github.com/DavidDengHui/jsb_update/releases/download/hmos/jsb_hmos_v1.0.1.1000101.hap";
-  var NAMES = ["gh-proxy.org", "ghfast.top", "ghproxy.net", "cdn.gh-proxy.org", "GitHub 直连"];
-  var LINES = [
-    "https://gh-proxy.org/" + DIRECT,
-    "https://ghfast.top/" + DIRECT,
-    "https://ghproxy.net/" + DIRECT,
-    "https://cdn.gh-proxy.org/" + DIRECT,
-    DIRECT
-  ];
 
   var ua = navigator.userAgent || "";
   var isHarmony = /HarmonyOS|OpenHarmony|ArkWeb|HuaweiBrowser/i.test(ua);
   var isIOS = /iPhone|iPad|iPod/i.test(ua);
 
   var $ = function (id) { return document.getElementById(id); };
-  var banner = $("banner"), main = $("main"), alt = $("alt"), copy = $("copy"),
-      steps = $("steps"), foot = $("foot"), dot = $("dot"), linetext = $("linetext"), toastEl = $("toast"), off = $("off");
-
-  var idx = 0, probe = [], times = [], painted = {};
+  var banner = $("banner"), main = $("main"), copy = $("copy"),
+      steps = $("steps"), foot = $("foot"), toastEl = $("toast"), off = $("off"),
+      qrbox = $("qrbox"), qrbig = $("qrbig"), qrmask = $("qrmask");
 
   function toast(msg, ms) {
     toastEl.textContent = msg;
     toastEl.className = "show";
     clearTimeout(toastEl._t);
-    toastEl._t = setTimeout(function () { toastEl.className = ""; }, ms || 2000);
-  }
-
-  function paint() {
-    var st = probe[idx];
-    dot.className = "dot " + (st === "ok" ? "ok" : st === "bad" ? "bad" : "wait");
-    var head = "线路 " + (idx + 1) + "/" + LINES.length + " · " + NAMES[idx];
-    if (st === "ok") linetext.textContent = head + " · 已连通 " + times[idx] + " ms";
-    else if (st === "bad") linetext.textContent = head + " · 连不上，点下面「换线路」";
-    else linetext.textContent = head + " · 正在检测…";
-    alt.textContent = "换线路 " + (idx + 1) + "/" + LINES.length;
+    toastEl._t = setTimeout(function () { toastEl.className = ""; }, ms || 2200);
   }
 
   function apply() {
-    var hap = LINES[idx];
     if (isHarmony) {
-      main.href = OFFICIAL;
       main.removeAttribute("download");
-      main.textContent = "官方通道安装";
-      off.href = hap;
-      off.setAttribute("download", "");
-      off.textContent = "下载安装包（.hap）";
-    } else {
-      main.href = hap;
-      main.setAttribute("download", "");
-      main.textContent = "下载安装包（.hap）";
-      off.href = OFFICIAL;
+      main.setAttribute("href", "#");
+      main.textContent = "一键安装";
+      off.textContent = "官方通道（备选）";
+      off.setAttribute("href", OFFICIAL);
       off.removeAttribute("download");
+    } else {
+      main.setAttribute("href", HAP);
+      main.setAttribute("download", "记事本-鸿蒙-1.0.3.hap");
+      main.textContent = "下载安装包（.hap）";
       off.textContent = "官方通道安装";
+      off.setAttribute("href", OFFICIAL);
+      off.removeAttribute("download");
     }
-    paint();
   }
-
-  // 可达性探测：能连上（跨域不透明响应也算通）即 ok，超时/断网 ok=bad
-  function check(i) {
-    probe[i] = "wait";
-    if (painted[i] !== 1) { painted[i] = 1; }
-    var t0 = Date.now(), ctl = new AbortController();
-    var timer = setTimeout(function () { try { ctl.abort(); } catch (e) {} }, 6000);
-    return fetch(LINES[i], { method: "HEAD", mode: "no-cors", cache: "no-store", signal: ctl.signal })
-      .then(function () { return "ok"; }, function () { return "bad"; })
-      .then(function (r) {
-        clearTimeout(timer);
-        probe[i] = r;
-        times[i] = Date.now() - t0;
-        if (i === idx) paint();
-        return r;
-      });
-  }
-
-  try {
-    if (location.href !== CANON) history.replaceState(null, "", CANON);
-  } catch (e) {}
-
   apply();
+
+  try { if (location.href !== CANON) history.replaceState(null, "", CANON); } catch (e) {}
 
   if (isHarmony) {
     banner.className = "banner ok";
-    banner.textContent = "已识别为鸿蒙设备。蓝色按钮走官方企业通道，可正常安装（首次需填一次手机号/编号）；直接下载的 .hap 只能被签名白名单内的设备安装。";
+    banner.textContent = "已识别为鸿蒙设备。点【一键安装】会直接唤起系统安装器，不经过浏览器下载。";
     steps.hidden = false;
-    foot.textContent = "网页直接下 .hap 时，华为浏览器只会保存文件、不会唤起安装器；这是系统限制，与页面无关。";
+    foot.textContent = "安装包为企业签名（北京瑞科远东科技有限公司），任意鸿蒙 5.0 及以上设备均可安装。";
   } else {
     banner.className = "banner";
     banner.textContent = isIOS
-      ? "当前是 iPhone / iPad，装不了鸿蒙包。请把本页链接发到鸿蒙手机的浏览器打开。"
-      : "当前不是鸿蒙浏览器。可以下载安装包，但只有鸿蒙 5.0 及以上设备才能安装。";
+      ? "当前是 iPhone / iPad，装不了鸿蒙包。请把本页链接发到鸿蒙手机的华为浏览器打开。"
+      : "当前不是鸿蒙浏览器。一键安装需要华为浏览器，这里只提供安装包下载。";
   }
-
-  // 并行测速，自动选最快
-  var done = 0;
-  for (var i = 0; i < LINES.length; i++) {
-    (function (k) {
-      check(k).then(function () {
-        if (++done < LINES.length) return;
-        var best = -1, bt = 1e9;
-        for (var j = 0; j < LINES.length; j++) {
-          if (probe[j] === "ok" && times[j] < bt) { bt = times[j]; best = j; }
-        }
-        if (best >= 0) {
-          idx = best; apply();
-          toast("已自动选中最快线路：" + NAMES[best] + "（" + bt + " ms）", 2600);
-        } else {
-          idx = 0; apply();
-          toast("线路都没连上，请检查网络后重试", 3000);
-        }
-      });
-    })(i);
-  }
-
-  alt.addEventListener("click", function (e) {
-    e.preventDefault();
-    idx = (idx + 1) % LINES.length;
-    apply();
-    toast("已换到线路 " + (idx + 1) + "/" + LINES.length + " · " + NAMES[idx] + "，正在检测…", 2000);
-    check(idx);
-  });
 
   main.addEventListener("click", function (e) {
-    if (probe[idx] === "bad") toast("这条线路刚才没连上，建议先点「换线路」", 2600);
-    else toast(isHarmony ? "已发出下载请求，注意看通知栏和系统安装弹窗" : "开始下载安装包…", 2400);
+    if (!isHarmony) return;
+    e.preventDefault();
+    toast("正在唤起系统安装器…", 2600);
+    location.href = DEEPLINK;
+    setTimeout(function () {
+      toast("若没有反应，请用华为浏览器打开本页再点一次", 3200);
+    }, 2500);
   });
 
-  var qrbox = $("qrbox"), qrbig = $("qrbig"), qrmask = $("qrmask");
   qrbig.innerHTML = $("qrimg").innerHTML;
   qrbox.addEventListener("click", function () { qrmask.className = "show"; });
   qrmask.addEventListener("click", function () { qrmask.className = ""; });
@@ -251,7 +180,7 @@
   copy.addEventListener("click", function (e) {
     e.preventDefault();
     var text = CANON;
-    var ok = function () { copy.textContent = "已复制"; toast("链接已复制，发到鸿蒙手机浏览器打开", 2200); };
+    var ok = function () { copy.textContent = "已复制"; toast("链接已复制，发到鸿蒙手机的华为浏览器打开", 2400); };
     function legacy() {
       var t = document.createElement("textarea");
       t.value = text; document.body.appendChild(t); t.select();
