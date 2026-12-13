@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.48",
+          "date": "2026-12-13T15:16:00+08:00",
+          "localizedDescription": "鸿蒙安装引导改为官方通道优先，说明 hap 直接下载无法唤起安装器。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.48.ipa",
+          "size": 298566,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.47",
           "date": "2026-12-13T15:12:00+08:00",
           "localizedDescription": "鸿蒙安装引导文案精简；分发页新增线路测速与二维码。",
@@ -149,7 +157,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.47"
+    "native": "2.9.48"
   },
   "platforms": {
     "android": {
@@ -170,8 +178,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.47",
-      "file": "jsb_ios_native_v2.9.47.ipa"
+      "version": "2.9.48",
+      "file": "jsb_ios_native_v2.9.48.ipa"
     }
   },
   "news": [
