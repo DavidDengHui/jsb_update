@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.45",
+          "date": "2026-12-13T14:47:00+08:00",
+          "localizedDescription": "鸿蒙版安装入口改走官方企业分发页，附四步引导与复制链接。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.45.ipa",
+          "size": 298422,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.44",
           "date": "2026-12-13T10:03:00+08:00",
           "localizedDescription": "修「所有线路都没拿到更新源」：版本匹配加三级兜底，源文件加结构校验，新增 jsDelivr 镜像梯队。",
@@ -125,7 +133,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.44"
+    "native": "2.9.45"
   },
   "platforms": {
     "android": {
@@ -136,9 +144,9 @@
     },
     "harmony": {
       "version": "1.0.1",
-      "versionCode": 1000101,
-      "file": "jsb_hmos_v1.0.1.1000101.hap",
-      "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/hmos/jsb_hmos_v1.0.1.1000101.hap"
+      "url": "https://ndst.tmsweb.cn/download/DownloadApp",
+      "install": "web",
+      "file": "jsb_hmos_v1.0.1.1000101.hap"
     },
     "ios": {
       "version": "1.1.1",
@@ -146,8 +154,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.44",
-      "file": "jsb_ios_native_v2.9.44.ipa"
+      "version": "2.9.45",
+      "file": "jsb_ios_native_v2.9.45.ipa"
     }
   },
   "news": [
