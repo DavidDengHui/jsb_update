@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.51",
+          "date": "2026-12-13T16:12:00+08:00",
+          "localizedDescription": "修复首页刚显示列表就清空变成「没有记录」：请求失败时保留上次缓存，冷启动失败自动重试两次，不再被并发请求的错误标记误清。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.51.ipa",
+          "size": 242903,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.50",
           "date": "2026-12-13T16:05:00+08:00",
           "localizedDescription": "体积优化：-Os + LTO + dead_strip + strip + zip -9，包体 298 KB → 243 KB（-19%）；logo 降采样到 160px。功能不变。",
@@ -85,14 +93,6 @@
           "localizedDescription": "鸿蒙入口改为自建分发页：识别鸿蒙直接安装，其他设备只给下载。",
           "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.46.ipa",
           "size": 298592,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.9.45",
-          "date": "2026-12-13T14:47:00+08:00",
-          "localizedDescription": "鸿蒙版安装入口改走官方企业分发页，附四步引导与复制链接。",
-          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.45.ipa",
-          "size": 298422,
           "minOSVersion": "15.0"
         }
       ],
@@ -134,8 +134,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.50",
-      "file": "jsb_ios_native_v2.9.50.ipa"
+      "version": "2.9.51",
+      "file": "jsb_ios_native_v2.9.51.ipa"
     }
   },
   "news": [
