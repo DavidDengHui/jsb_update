@@ -111,7 +111,7 @@
   var CANON = "https://daviddenghui.github.io/jsb_update/";
   var MANIFEST = CANON + "manifest.json5";
   var DEEPLINK = "store://enterprise/manifest?url=" + MANIFEST;
-  var HAP = CANON + "harmony.hap";
+  var HAP = CANON + "jsb_hmos_v1.0.3.1000103.hap";
   var OFFICIAL = "https://ndst.tmsweb.cn/download/DownloadApp";
 
   var ua = navigator.userAgent || "";
@@ -140,7 +140,7 @@
       off.removeAttribute("download");
     } else {
       main.setAttribute("href", HAP);
-      main.setAttribute("download", "记事本-鸿蒙-1.0.3.hap");
+      main.setAttribute("download", "jsb_hmos_v1.0.3.1000103.hap");
       main.textContent = "下载安装包（.hap）";
       off.textContent = "官方通道安装";
       off.setAttribute("href", OFFICIAL);
