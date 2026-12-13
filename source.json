@@ -48,11 +48,11 @@
       "category": "productivity",
       "versions": [
         {
-          "version": "2.9.36",
-          "date": "2026-12-13T02:35:00+08:00",
-          "localizedDescription": "筛选面板标签改成标签云：胶囊按钮自动换行，点选即高亮，不再一行一个往下拉。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.36.ipa",
-          "size": 288063,
+          "version": "2.9.37",
+          "date": "2026-12-13T02:52:00+08:00",
+          "localizedDescription": "选图改用系统 PHPicker：点开秒出、支持多选；反馈缩略图点按放大、长按删除。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.37.ipa",
+          "size": 290920,
           "minOSVersion": "15.0"
         }
       ],
@@ -69,7 +69,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.36"
+    "native": "2.9.37"
   },
   "platforms": {
     "android": {
@@ -90,8 +90,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.36",
-      "file": "jsb_ios_native_v2.9.36.ipa"
+      "version": "2.9.37",
+      "file": "jsb_ios_native_v2.9.37.ipa"
     }
   },
   "news": [
