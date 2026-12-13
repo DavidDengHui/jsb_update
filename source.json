@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.50",
+          "date": "2026-12-13T16:05:00+08:00",
+          "localizedDescription": "体积优化：-Os + LTO + dead_strip + strip + zip -9，包体 298 KB → 243 KB（-19%）；logo 降采样到 160px。功能不变。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.50.ipa",
+          "size": 242577,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.49",
           "date": "2026-12-13T15:50:00+08:00",
           "localizedDescription": "鸿蒙入口改为固定直达页（?p=harmony），安装引导改成一键安装；安装包面板版本号同步 1.0.3。",
@@ -85,14 +93,6 @@
           "localizedDescription": "鸿蒙版安装入口改走官方企业分发页，附四步引导与复制链接。",
           "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.45.ipa",
           "size": 298422,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.9.44",
-          "date": "2026-12-13T10:03:00+08:00",
-          "localizedDescription": "修「所有线路都没拿到更新源」：版本匹配加三级兜底，源文件加结构校验，新增 jsDelivr 镜像梯队。",
-          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.44.ipa",
-          "size": 297718,
           "minOSVersion": "15.0"
         }
       ],
@@ -134,8 +134,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.49",
-      "file": "jsb_ios_native_v2.9.49.ipa"
+      "version": "2.9.50",
+      "file": "jsb_ios_native_v2.9.50.ipa"
     }
   },
   "news": [
