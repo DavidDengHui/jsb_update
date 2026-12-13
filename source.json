@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.42",
+          "date": "2026-12-13T09:52:00+08:00",
+          "localizedDescription": "更新源地址改为 GitHub 原始地址，访问时自动并发直连 + 4 条反代线路；旧的反代地址偏好自动作废。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.42.ipa",
+          "size": 295556,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.41",
           "date": "2026-12-13T09:38:00+08:00",
           "localizedDescription": "通知详情不再重复标题；新增导语、小标题、列表项排版样式，源站通知改为苹果官网式行文。",
@@ -101,7 +109,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.41"
+    "native": "2.9.42"
   },
   "platforms": {
     "android": {
@@ -122,8 +130,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.41",
-      "file": "jsb_ios_native_v2.9.41.ipa"
+      "version": "2.9.42",
+      "file": "jsb_ios_native_v2.9.42.ipa"
     }
   },
   "news": [
