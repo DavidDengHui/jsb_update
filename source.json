@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.46",
+          "date": "2026-12-13T15:06:00+08:00",
+          "localizedDescription": "鸿蒙入口改为自建分发页：识别鸿蒙直接安装，其他设备只给下载。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.46.ipa",
+          "size": 298592,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.45",
           "date": "2026-12-13T14:47:00+08:00",
           "localizedDescription": "鸿蒙版安装入口改走官方企业分发页，附四步引导与复制链接。",
@@ -133,7 +141,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.45"
+    "native": "2.9.46"
   },
   "platforms": {
     "android": {
@@ -144,7 +152,7 @@
     },
     "harmony": {
       "version": "1.0.1",
-      "url": "https://ndst.tmsweb.cn/download/DownloadApp",
+      "url": "https://daviddenghui.github.io/jsb_update/",
       "install": "web",
       "file": "jsb_hmos_v1.0.1.1000101.hap"
     },
@@ -154,8 +162,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.45",
-      "file": "jsb_ios_native_v2.9.45.ipa"
+      "version": "2.9.46",
+      "file": "jsb_ios_native_v2.9.46.ipa"
     }
   },
   "news": [
