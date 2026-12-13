@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.40",
+          "date": "2026-12-13T09:32:00+08:00",
+          "localizedDescription": "更新检查改多线路自动切换（gh-proxy 主域 / ghfast / gh-proxy.com / GitHub 直连）并显示每条线路的失败原因，支持一键重试；安装包面板在源连不上时明确提示。",
+          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.40.ipa",
+          "size": 294743,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.39",
           "date": "2026-12-13T09:24:00+08:00",
           "localizedDescription": "分享过程支持取消：单条分享与一键分享的浮窗都带「取消」按钮，点了立即中断后续、按钮恢复可用。",
@@ -85,7 +93,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.39"
+    "native": "2.9.40"
   },
   "platforms": {
     "android": {
@@ -106,8 +114,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.39",
-      "file": "jsb_ios_native_v2.9.39.ipa"
+      "version": "2.9.40",
+      "file": "jsb_ios_native_v2.9.40.ipa"
     }
   },
   "news": [
