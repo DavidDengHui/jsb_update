@@ -48,6 +48,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.55",
+          "date": "2026-12-14",
+          "localizedDescription": "按实测结果重写分享加分：调官方 share 接口补「其他渠道分享」，再用微博 UA 打开分享落地页补「分享到微博」，一篇已有微信分享分的头条可再多拿 2 分；不再空轮询五个 UA。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.53.ipa",
+          "size": 245320,
+          "minOSVersion": "15.0",
+          "file": "jsb_ios_native_v2.9.55.ipa",
+          "notes": "分享三枪打通：微信 UA 落地页拿 560、微博 UA 拿 561、share 接口拿 565，全新文章一键分享即可满 3 分"
+        },
+        {
           "version": "2.9.54",
           "date": "2026-12-14",
           "localizedDescription": "按实测结果重写分享加分：调官方 share 接口补「其他渠道分享」，再用微博 UA 打开分享落地页补「分享到微博」，一篇已有微信分享分的头条可再多拿 2 分；不再空轮询五个 UA。",
@@ -160,8 +170,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.54",
-      "file": "jsb_ios_native_v2.9.54.ipa"
+      "version": "2.9.55",
+      "file": "jsb_ios_native_v2.9.55.ipa"
     }
   },
   "news": [
