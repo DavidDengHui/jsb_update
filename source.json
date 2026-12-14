@@ -48,6 +48,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.60",
+          "date": "2026-12-14",
+          "localizedDescription": "「到期提醒」「新头条提醒」两个开关搬到「设置」二级页，紧跟登录密码之后单独成组；「我的」页恢复为 账号 / 消息 两块。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.60.ipa",
+          "size": 250141,
+          "minOSVersion": "15.0",
+          "file": "jsb_ios_native_v2.9.60.ipa",
+          "notes": "设置页新增「提醒」组（两行，带副标题说明），分组顺序：账号 / 提醒 / 外观 / 协议 / 版本与缓存 / 切换账号 / 退出登录"
+        },
+        {
           "version": "2.9.59",
           "date": "2026-12-14",
           "localizedDescription": "「我的」页把「到期提醒」「新头条提醒」独立成一组，放在账号下面；任务列表筛选新增「已过期」，可一直下滑加载并像进行中头条一样点进去操作。",
@@ -210,8 +220,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.59",
-      "file": "jsb_ios_native_v2.9.59.ipa"
+      "version": "2.9.60",
+      "file": "jsb_ios_native_v2.9.60.ipa"
     }
   },
   "news": [
