@@ -48,6 +48,16 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.61",
+          "date": "2026-12-15",
+          "localizedDescription": "修分享漏分：三枪打完后回查积分流水，发现微博（561）没记上就隔 3 秒单独补打，最多补 3 轮；单篇提示 3/3 或未满，一键分享汇总有几篇没打满。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.61.ipa",
+          "size": 251959,
+          "minOSVersion": "15.0",
+          "file": "jsb_ios_native_v2.9.61.ipa",
+          "notes": "分享打分改为「三枪 + 回查流水 + 缺渠道补打」，解决新发布任务只拿到 2 分（微信+其他）的问题"
+        },
+        {
           "version": "2.9.60",
           "date": "2026-12-14",
           "localizedDescription": "「到期提醒」「新头条提醒」两个开关搬到「设置」二级页，紧跟登录密码之后单独成组；「我的」页恢复为 账号 / 消息 两块。",
@@ -220,8 +230,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.60",
-      "file": "jsb_ios_native_v2.9.60.ipa"
+      "version": "2.9.61",
+      "file": "jsb_ios_native_v2.9.61.ipa"
     }
   },
   "news": [
