@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.66",
+          "date": "2026-12-15T17:46:00+08:00",
+          "localizedDescription": "修 2.9.65 点开账号详情卡死：表头在布局回调里反复赋值造成无限递归，已改为按宽度去重只排一次。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.66.ipa",
+          "size": 260493,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.65",
           "date": "2026-12-15T17:08:00+08:00",
           "localizedDescription": "账号详情：头像按真实宽度居中并加大上留白；面板可上拉展开，删除入口不用滚动也能看到。",
@@ -262,8 +270,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.65",
-      "file": "jsb_ios_native_v2.9.65.ipa"
+      "version": "2.9.66",
+      "file": "jsb_ios_native_v2.9.66.ipa"
     }
   },
   "news": [
