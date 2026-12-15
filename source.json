@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.65",
+          "date": "2026-12-15T17:08:00+08:00",
+          "localizedDescription": "账号详情：头像按真实宽度居中并加大上留白；面板可上拉展开，删除入口不用滚动也能看到。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.65.ipa",
+          "size": 260491,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.64",
           "date": "2026-12-15T16:02:00+08:00",
           "localizedDescription": "账号簿：点用户行打开账号详情，工号可复制、看队内排名与积分，也能在详情里删除；收录时一并记住 userId，排行匹配更准。",
@@ -254,8 +262,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.64",
-      "file": "jsb_ios_native_v2.9.64.ipa"
+      "version": "2.9.65",
+      "file": "jsb_ios_native_v2.9.65.ipa"
     }
   },
   "news": [
