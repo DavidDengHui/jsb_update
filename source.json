@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.64",
+          "date": "2026-12-15T16:02:00+08:00",
+          "localizedDescription": "账号簿：点用户行打开账号详情，工号可复制、看队内排名与积分，也能在详情里删除；收录时一并记住 userId，排行匹配更准。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.64.ipa",
+          "size": 260145,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.63",
           "date": "2026-12-15T15:28:00+08:00",
           "localizedDescription": "已过期头条修两处：类型标签按积分流水里真实做过的动作还原（评论/点赞/分享不再一律标成分享），封面图按任务 id 现取并缓存。",
@@ -246,8 +254,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.63",
-      "file": "jsb_ios_native_v2.9.63.ipa"
+      "version": "2.9.64",
+      "file": "jsb_ios_native_v2.9.64.ipa"
     }
   },
   "news": [
