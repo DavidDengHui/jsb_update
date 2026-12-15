@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.63",
+          "date": "2026-12-15T15:28:00+08:00",
+          "localizedDescription": "已过期头条修两处：类型标签按积分流水里真实做过的动作还原（评论/点赞/分享不再一律标成分享），封面图按任务 id 现取并缓存。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.63.ipa",
+          "size": 256515,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.62",
           "date": "2026-12-15T14:15:00+08:00",
           "localizedDescription": "「已过期」改成历史头条全收录：本地归档 + 积分流水反查，除进行中以外出现过的头条都能翻到，还能照常分享、上传截图、看头条数据。",
@@ -238,8 +246,8 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.62",
-      "file": "jsb_ios_native_v2.9.62.ipa"
+      "version": "2.9.63",
+      "file": "jsb_ios_native_v2.9.63.ipa"
     }
   },
   "news": [
