@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.70",
+          "date": "2026-12-21T03:53:00+08:00",
+          "localizedDescription": "修正 LiveContainer 下的通知权限判断：设置页不再误报「系统通知未授权」，改为「由 LiveContainer 管理 · 点此设置」；LC 下到期提醒与新头条通知不再被 guest 授权状态拦住，按 LC 宿主已允许通知正常排程；启动/登录不再在 LC 内重复申请授权，开关只控制提醒本身。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.70.ipa",
+          "size": 271782,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.69",
           "date": "2026-12-21T00:15:00+08:00",
           "localizedDescription": "登录页密码登录新增「忘记登录密码」：支持短信验证码重置，验证不了时可强制重置；通知改进：启动/登录主动申请权限，设置页显示真实授权状态并可跳转系统/LC 通知设置，前台发现新头条即使未授权也在 App 内提醒；头条列表每条任务顶部显示到期时间与每秒实时滚动的倒计时。",
@@ -265,7 +273,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.69"
+    "native": "2.9.70"
   },
   "platforms": {
     "android": {
@@ -290,10 +298,10 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.69",
-      "file": "jsb_ios_native_v2.9.69.ipa",
-      "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.69.ipa",
-      "size": 271192
+      "version": "2.9.70",
+      "file": "jsb_ios_native_v2.9.70.ipa",
+      "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.70.ipa",
+      "size": 271782
     }
   },
   "news": [
