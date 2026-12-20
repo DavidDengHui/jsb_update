@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.69",
+          "date": "2026-12-21T00:15:00+08:00",
+          "localizedDescription": "登录页密码登录新增「忘记登录密码」：支持短信验证码重置，验证不了时可强制重置；通知改进：启动/登录主动申请权限，设置页显示真实授权状态并可跳转系统/LC 通知设置，前台发现新头条即使未授权也在 App 内提醒；头条列表每条任务顶部显示到期时间与每秒实时滚动的倒计时。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.69.ipa",
+          "size": 271192,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.68",
           "date": "2026-12-20T23:55:00+08:00",
           "localizedDescription": "单篇「完成分享」改为先查已得渠道再弹中央弹窗：微信/微博/其他三渠道按钮（已得分的禁用不亮）可单独补分，全部完成只补缺失渠道；右上角一键分享改为静默全量检测每篇得分状态后按缺失渠道补分，不弹选择框。",
@@ -257,7 +265,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.48"
+    "native": "2.9.69"
   },
   "platforms": {
     "android": {
@@ -283,7 +291,9 @@
     },
     "native": {
       "version": "2.9.69",
-      "file": "jsb_ios_native_v2.9.69.ipa"
+      "file": "jsb_ios_native_v2.9.69.ipa",
+      "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.69.ipa",
+      "size": 271192
     }
   },
   "news": [
