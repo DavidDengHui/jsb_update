@@ -52,7 +52,7 @@
           "date": "2026-12-21T23:10:00+08:00",
           "localizedDescription": "头条进行中任务下拉时显示今日积分卡片：今日共积、分享、评论、点赞（没有的类别不显示）；松手自动收回；下拉距离需超过约 1/3 屏且整次手势未回缩，松手才触发刷新。",
           "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.71.ipa",
-          "size": 277192,
+          "size": 277179,
           "minOSVersion": "15.0"
         },
         {
@@ -309,7 +309,7 @@
       "version": "2.9.71",
       "file": "jsb_ios_native_v2.9.71.ipa",
       "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.71.ipa",
-      "size": 277192
+      "size": 277179
     }
   },
   "news": [
