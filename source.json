@@ -297,7 +297,8 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.73"
+    "native": "2.9.73",
+    "androidHelper": "2.9.51"
   },
   "platforms": {
     "android": {
@@ -326,9 +327,27 @@
       "file": "jsb_ios_native_v2.9.73.ipa",
       "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.73.ipa",
       "size": 278185
+    },
+    "androidHelper": {
+      "version": "2.9.51",
+      "versionCode": 2951,
+      "file": "jsb_helper_v2.9.51.apk",
+      "url": "https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.51/jsb_helper_v2.9.51.apk",
+      "size": 1792872,
+      "sha256": "413aa420c1b5ebff41da2ce0d7a8bccae2073999f2ff6b045b94a5da1e469c26"
     }
   },
   "news": [
+    {
+      "title": "安卓版助手正式上线",
+      "identifier": "android-helper-2-9-51",
+      "caption": "原生 Android 版记事本助手上线：Material 3 原生控件，功能对齐 iOS 版，安装包约 1.7 MB。",
+      "body": "<div class=\"nb-lead\">原生 Android 版「记事本助手」今天正式上线，功能与 iOS 原生版对齐：全原生 Material 3 控件，无 WebView，安装包约 1.7 MB。</div><div class=\"nb-h2\">头条</div><div class=\"nb-item\">进行中/今天/近3天/近7天/近30天/自定义日期与标签云筛选，搜索、下拉刷新、类型分段、历史补录。</div><div class=\"nb-item\">详情浮窗支持上传截图、完成分享、阅读原文和单条头条数据；系统照片选择器最多 9 张、上传后可改评论/点赞分类并提交。</div><div class=\"nb-h2\">统计</div><div class=\"nb-item\">累计积分与 9 项排名、头条完成率、今日战报、队内积分排行、积分流水。</div><div class=\"nb-h2\">我的</div><div class=\"nb-item\">消息通知、我的反馈、账号簿、多账号切换、修改昵称/手机号/密码、深浅色外观、解锁保护、到期提醒与更新源检查。</div><div class=\"nb-h2\">安装</div><div class=\"nb-item\">包名 <b>com.ddh.jsbHelper</b>，支持 Android 8.0 及以上，无需上架应用商店，下载 APK 直接安装即可。</div><div class=\"nb-item\">下载地址：<a href=\"https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.51/jsb_helper_v2.9.51.apk\">https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.51/jsb_helper_v2.9.51.apk</a></div><div class=\"nb-item\">源码仓库：<a href=\"https://github.com/DavidDengHui/jsb_helper\">github.com/DavidDengHui/jsb_helper</a></div>",
+      "date": "2026-12-23T01:20:00+08:00",
+      "tintColor": "#1B6FF0",
+      "notify": true,
+      "appID": "com.fuzhou.news.notepad.native"
+    },
     {
       "title": "记事本助手上线通知",
       "identifier": "v2-9-27",
