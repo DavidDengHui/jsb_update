@@ -332,19 +332,19 @@
       "version": "2.9.73",
       "versionCode": 2973,
       "file": "jsb_helper_v2.9.73.apk",
-      "url": "https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.73/jsb_helper_v2.9.73.apk",
-      "size": 1814000,
-      "sha256": "fae098450facd144fd79ef4fc070aa3739e9d140372f621dcbc3d4261dd977bf",
-      "note": "对齐 iOS 2.9.73；设置二级页、专有更新渠道、过期归档、分享渠道补分、通知图片与权限自检。"
+      "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.73/jsb_helper_v2.9.73.apk",
+      "size": 1816896,
+      "sha256": "2e95570d13a4f41b6cd89eadf8dfaea626b1a65e4842b85c072a358e0e2aa949",
+      "note": "对齐 iOS 2.9.73；设置二级页、专有更新渠道、过期归档、分享渠道补分、通知图片、权限自检；列表触底分页与下载加速反代。"
     }
   },
   "news": [
     {
       "title": "安卓版助手 2.9.73 上线",
       "identifier": "android-helper-2-9-73",
-      "caption": "对齐 iOS 2.9.73：设置二级页、本软件专有更新渠道、过期归档、分享渠道补分、通知图片与真实权限自检。",
-      "body": "<div class=\"nb-lead\">Android 原生版「记事本助手」<b>2.9.73</b> 上线，全面对齐 iOS 最新版 2.9.73：设置独立二级页、本软件专有更新渠道、已过期头条归档、分享渠道补分、通知正文图片与真实权限自检。</div><div class=\"nb-h2\">我的与设置</div><div class=\"nb-item\">「我的」保留头像、账号、账号簿与消息；设置进入独立二级页，分组管理账号、通知、外观与安全、协议清单、更新与维护。</div><div class=\"nb-h2\">本软件专有更新渠道</div><div class=\"nb-item\">检查更新面板与 iOS 对齐，并新增 Android 助手专有渠道：读取更新源 platforms.androidHelper，直接给本软件推送新版本 APK。</div><div class=\"nb-h2\">头条与分享</div><div class=\"nb-item\">今日积分与今日发布头条信息卡；已过期筛选通过本地归档 + 积分流水反查还原历史头条；完成分享按微信/微博/其他渠道显示已得分并只补缺失分。</div><div class=\"nb-h2\">权限与通知</div><div class=\"nb-item\">APP 权限管理逐项核对应用实际权限（通知、生物识别、照片选择器、网络、剪贴板）；通知支持正文图片、到期提醒与新头条提醒。</div><div class=\"nb-h2\">界面预览</div><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_helper/main/screenshots/tasks.png\"><p></p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_helper/main/screenshots/settings.png\"><p></p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_helper/main/screenshots/update.png\"><p></p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_helper/main/screenshots/permissions.png\"><p></p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_helper/main/screenshots/share.png\"><div class=\"nb-h2\">安装</div><div class=\"nb-item\">包名 com.ddh.jsbHelper，支持 Android 8.0 及以上，约 1.7 MB，下载 APK 直接安装。</div><div class=\"nb-item\">下载地址：<a href=\"https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.73/jsb_helper_v2.9.73.apk\">https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.73/jsb_helper_v2.9.73.apk</a></div><div class=\"nb-item\">源码仓库：<a href=\"https://github.com/DavidDengHui/jsb_helper\">github.com/DavidDengHui/jsb_helper</a></div><div class=\"nb-item\">iOS 最新源码：<a href=\"https://github.com/DavidDengHui/jsb_native\">github.com/DavidDengHui/jsb_native</a></div>",
-      "date": "2026-12-23T08:00:00+08:00",
+      "caption": "对齐 iOS 2.9.73：设置二级页、专有更新渠道、过期归档、分享渠道补分、图片多线路加载、列表触底分页与真实权限自检。",
+      "body": "<div class=\"nb-lead\">Android 原生版「记事本助手」<b>2.9.73</b> 上线，全面对齐 iOS 最新版 2.9.73：设置独立二级页、本软件专有更新渠道、已过期头条归档、分享渠道补分、通知正文图片与真实权限自检。</div><div class=\"nb-h2\">列表分页与下载加速</div><div class=\"nb-item\">消息通知、我的反馈、队内排行、积分流水已支持触底分页（加载中 / 上拉加载更多 / 没有更多了 / 失败重试），历史头条可继续上滑翻查；公告图片多线路自动回退，安装包下载统一走 gh-proxy 加速反代。</div><div class=\"nb-h2\">我的与设置</div><div class=\"nb-item\">「我的」保留头像、账号、账号簿与消息；设置进入独立二级页，分组管理账号、通知、外观与安全、协议清单、更新与维护。</div><div class=\"nb-h2\">本软件专有更新渠道</div><div class=\"nb-item\">检查更新面板与 iOS 对齐，并新增 Android 助手专有渠道：读取更新源 platforms.androidHelper，直接给本软件推送新版本 APK。</div><div class=\"nb-h2\">头条与分享</div><div class=\"nb-item\">今日积分与今日发布头条信息卡；已过期筛选通过本地归档 + 积分流水反查还原历史头条；完成分享按微信/微博/其他渠道显示已得分并只补缺失分。</div><div class=\"nb-h2\">权限与通知</div><div class=\"nb-item\">APP 权限管理逐项核对应用实际权限（通知、生物识别、照片选择器、网络、剪贴板）；通知支持正文图片、到期提醒与新头条提醒。</div><div class=\"nb-h2\">界面预览</div><img src=\"https://gcore.jsdelivr.net/gh/DavidDengHui/jsb_helper@main/screenshots/tasks.png\"><p></p><img src=\"https://gcore.jsdelivr.net/gh/DavidDengHui/jsb_helper@main/screenshots/settings.png\"><p></p><img src=\"https://gcore.jsdelivr.net/gh/DavidDengHui/jsb_helper@main/screenshots/update.png\"><p></p><img src=\"https://gcore.jsdelivr.net/gh/DavidDengHui/jsb_helper@main/screenshots/permissions.png\"><p></p><img src=\"https://gcore.jsdelivr.net/gh/DavidDengHui/jsb_helper@main/screenshots/share.png\"><div class=\"nb-h2\">安装</div><div class=\"nb-item\">包名 com.ddh.jsbHelper，支持 Android 8.0 及以上，约 1.7 MB，下载 APK 直接安装。</div><div class=\"nb-item\">下载地址：<a href=\"https://gh-proxy.org/https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.73/jsb_helper_v2.9.73.apk\">https://gh-proxy.org/https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.73/jsb_helper_v2.9.73.apk</a></div><div class=\"nb-item\">源码仓库：<a href=\"https://github.com/DavidDengHui/jsb_helper\">github.com/DavidDengHui/jsb_helper</a></div><div class=\"nb-item\">iOS 最新源码：<a href=\"https://github.com/DavidDengHui/jsb_native\">github.com/DavidDengHui/jsb_native</a></div>",
+      "date": "2026-12-23T09:50:00+08:00",
       "tintColor": "#1B6FF0",
       "notify": true,
       "appID": "com.fuzhou.news.notepad.native"
