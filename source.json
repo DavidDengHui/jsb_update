@@ -298,7 +298,7 @@
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
     "native": "2.9.73",
-    "androidHelper": "2.9.51"
+    "androidHelper": "2.9.73"
   },
   "platforms": {
     "android": {
@@ -329,21 +329,22 @@
       "size": 278185
     },
     "androidHelper": {
-      "version": "2.9.51",
-      "versionCode": 2951,
-      "file": "jsb_helper_v2.9.51.apk",
-      "url": "https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.51/jsb_helper_v2.9.51.apk",
-      "size": 1794224,
-      "sha256": "282ba5972bf17b3a871dcbbd56442aad99bb77d52c22f50c3ff78386e9c804c8"
+      "version": "2.9.73",
+      "versionCode": 2973,
+      "file": "jsb_helper_v2.9.73.apk",
+      "url": "https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.73/jsb_helper_v2.9.73.apk",
+      "size": 1814000,
+      "sha256": "fae098450facd144fd79ef4fc070aa3739e9d140372f621dcbc3d4261dd977bf",
+      "note": "对齐 iOS 2.9.73；设置二级页、专有更新渠道、过期归档、分享渠道补分、通知图片与权限自检。"
     }
   },
   "news": [
     {
-      "title": "安卓版助手正式上线",
-      "identifier": "android-helper-2-9-51",
-      "caption": "原生 Android 版记事本助手上线：Material 3 原生控件，功能对齐 iOS 版，安装包约 1.7 MB。",
-      "body": "<div class=\"nb-lead\">原生 Android 版「记事本助手」今天正式上线，功能与 iOS 原生版对齐：全原生 Material 3 控件，无 WebView，安装包约 1.7 MB。</div><div class=\"nb-h2\">头条</div><div class=\"nb-item\">进行中/今天/近3天/近7天/近30天/自定义日期与标签云筛选，搜索、下拉刷新、类型分段、历史补录。</div><div class=\"nb-item\">详情浮窗支持上传截图、完成分享、阅读原文和单条头条数据；系统照片选择器最多 9 张、上传后可改评论/点赞分类并提交。</div><div class=\"nb-h2\">统计</div><div class=\"nb-item\">累计积分与 9 项排名、头条完成率、今日战报、队内积分排行、积分流水。</div><div class=\"nb-h2\">我的</div><div class=\"nb-item\">消息通知、我的反馈、账号簿、多账号切换、修改昵称/手机号/密码、深浅色外观、解锁保护、到期提醒与更新源检查。</div><div class=\"nb-h2\">安装</div><div class=\"nb-item\">包名 <b>com.ddh.jsbHelper</b>，支持 Android 8.0 及以上，无需上架应用商店，下载 APK 直接安装即可。</div><div class=\"nb-item\">下载地址：<a href=\"https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.51/jsb_helper_v2.9.51.apk\">https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.51/jsb_helper_v2.9.51.apk</a></div><div class=\"nb-item\">源码仓库：<a href=\"https://github.com/DavidDengHui/jsb_helper\">github.com/DavidDengHui/jsb_helper</a></div>",
-      "date": "2026-12-23T01:20:00+08:00",
+      "title": "安卓版助手 2.9.73 上线",
+      "identifier": "android-helper-2-9-73",
+      "caption": "对齐 iOS 2.9.73：设置二级页、本软件专有更新渠道、过期归档、分享渠道补分、通知图片与真实权限自检。",
+      "body": "<div class=\"nb-lead\">Android 原生版「记事本助手」<b>2.9.73</b> 上线，全面对齐 iOS 最新版 2.9.73：设置独立二级页、本软件专有更新渠道、已过期头条归档、分享渠道补分、通知正文图片与真实权限自检。</div><div class=\"nb-h2\">我的与设置</div><div class=\"nb-item\">「我的」保留头像、账号、账号簿与消息；设置进入独立二级页，分组管理账号、通知、外观与安全、协议清单、更新与维护。</div><div class=\"nb-h2\">本软件专有更新渠道</div><div class=\"nb-item\">检查更新面板与 iOS 对齐，并新增 Android 助手专有渠道：读取更新源 platforms.androidHelper，直接给本软件推送新版本 APK。</div><div class=\"nb-h2\">头条与分享</div><div class=\"nb-item\">今日积分与今日发布头条信息卡；已过期筛选通过本地归档 + 积分流水反查还原历史头条；完成分享按微信/微博/其他渠道显示已得分并只补缺失分。</div><div class=\"nb-h2\">权限与通知</div><div class=\"nb-item\">APP 权限管理逐项核对应用实际权限（通知、生物识别、照片选择器、网络、剪贴板）；通知支持正文图片、到期提醒与新头条提醒。</div><div class=\"nb-h2\">界面预览</div><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_helper/main/screenshots/tasks.png\"><p></p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_helper/main/screenshots/settings.png\"><p></p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_helper/main/screenshots/update.png\"><p></p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_helper/main/screenshots/permissions.png\"><p></p><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_helper/main/screenshots/share.png\"><div class=\"nb-h2\">安装</div><div class=\"nb-item\">包名 com.ddh.jsbHelper，支持 Android 8.0 及以上，约 1.7 MB，下载 APK 直接安装。</div><div class=\"nb-item\">下载地址：<a href=\"https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.73/jsb_helper_v2.9.73.apk\">https://github.com/DavidDengHui/jsb_helper/releases/download/v2.9.73/jsb_helper_v2.9.73.apk</a></div><div class=\"nb-item\">源码仓库：<a href=\"https://github.com/DavidDengHui/jsb_helper\">github.com/DavidDengHui/jsb_helper</a></div><div class=\"nb-item\">iOS 最新源码：<a href=\"https://github.com/DavidDengHui/jsb_native\">github.com/DavidDengHui/jsb_native</a></div>",
+      "date": "2026-12-23T08:00:00+08:00",
       "tintColor": "#1B6FF0",
       "notify": true,
       "appID": "com.fuzhou.news.notepad.native"
