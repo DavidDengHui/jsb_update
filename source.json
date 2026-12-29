@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.76",
+          "date": "2026-12-29T21:24:00+08:00",
+          "localizedDescription": "修正上传截图长按菜单：评论、点赞始终可选，任务未要求的类型标注「（本条未要求）」；分享 / 评中评 / 评中赞仍按头条要求出现。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.76.ipa",
+          "size": 279348,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.75",
           "date": "2026-12-29T16:07:00+08:00",
           "localizedDescription": "分享任务也开放「上传截图」入口：任务详情里纯分享头条多出上传截图（次要位，主按钮仍是完成分享），上传页可把图片标为分享类型提交，用来验证平台是否按截图给分享计分；新上传图片默认标成该头条还缺的类型。",
@@ -313,7 +321,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.75",
+    "native": "2.9.76",
     "androidHelper": "2.9.73"
   },
   "platforms": {
@@ -339,10 +347,10 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.75",
-      "file": "jsb_ios_native_v2.9.75.ipa",
-      "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.75.ipa",
-      "size": 279306
+      "version": "2.9.76",
+      "file": "jsb_ios_native_v2.9.76.ipa",
+      "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.76.ipa",
+      "size": 279348
     },
     "androidHelper": {
       "version": "2.9.73",
