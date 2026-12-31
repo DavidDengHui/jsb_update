@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.87",
+          "date": "2026-12-31T12:31:49Z",
+          "localizedDescription": "GT Go 安装深链按新规范补齐参数：gtgo://install?url=<直链>&type=subapp&bundleId=com.fuzhou.news.notepad.native，指定安装方式为子应用、指定包名，跳过安装方式抽屉和包名确认两步",
+          "downloadURL": "https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.87.ipa",
+          "size": 289745,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.86",
           "date": "2026-12-31T12:15:09Z",
           "localizedDescription": "「阅读原文」改用系统 SFSafari 打开，不再被微博 App 的通用链接接管（此前会跳进微博 App 显示「页面不存在」，看不出链接真假）；链接自动清洗 &amp;、\\/ 与未编码字符；长按「阅读原文」可复制原文链接",
@@ -401,7 +409,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.86",
+    "native": "2.9.87",
     "androidHelper": "2.9.73"
   },
   "platforms": {
@@ -426,7 +434,7 @@
       "build": 111,
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
-    "native": "2.9.86",
+    "native": "2.9.87",
     "androidHelper": {
       "version": "2.9.73",
       "versionCode": 2973,
