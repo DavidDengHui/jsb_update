@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.85",
+          "date": "2026-12-31T11:29:57Z",
+          "localizedDescription": "右上角「一键分享」改「分享」；每次分享都给出成败结论：按分享前后累计积分变化判定（流水被限流也能判断），同时保留流水逐渠道明细",
+          "downloadURL": "https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.85.ipa",
+          "size": 287351,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.84",
           "date": "2026-12-31T11:18:35Z",
           "localizedDescription": "分享链路（取分享信息/各渠道分享/积分流水核对/已读上报）、通知与反馈列表、通知详情、头条列表、标签加载失败时，都把服务端 message 原话反馈出来",
@@ -385,7 +393,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.84",
+    "native": "2.9.85",
     "androidHelper": "2.9.73"
   },
   "platforms": {
@@ -410,7 +418,7 @@
       "build": 111,
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
-    "native": "2.9.84",
+    "native": "2.9.85",
     "androidHelper": {
       "version": "2.9.73",
       "versionCode": 2973,
