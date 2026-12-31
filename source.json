@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.78",
+          "date": "2026-12-31T16:12:00+08:00",
+          "localizedDescription": "分清子应用宿主：以前在 GT Go 里运行也会被当成 LiveContainer，现在按 LC_HOME_PATH 形态和宿主包名识别，权限页、通知管理、设置里的宿主名都显示正确（GT Go / LiveContainer）。检查更新在装了 GT Go 时多一个「用 GT Go 更新」，选它会复制安装包直链并回到 GT Go 侧载页，用「从 URL 安装」粘贴即可。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.78.ipa",
+          "size": 281819,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.77",
           "date": "2026-12-31T16:05:00+08:00",
           "localizedDescription": "队内积分排行改为按积分从高到低排序：原来直接照接口返回顺序排列，名次用行号生成，导致分高的人排到后面；账号详情里的「第 N 名」也统一按同一份排序计算。",
@@ -329,7 +337,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.77",
+    "native": "2.9.78",
     "androidHelper": "2.9.73"
   },
   "platforms": {
@@ -355,10 +363,10 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.77",
-      "file": "jsb_ios_native_v2.9.77.ipa",
-      "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.77.ipa",
-      "size": 279676
+      "version": "2.9.78",
+      "file": "jsb_ios_native_v2.9.78.ipa",
+      "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.78.ipa",
+      "size": 281819
     },
     "androidHelper": {
       "version": "2.9.73",
