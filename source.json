@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.83",
+          "date": "2026-12-31T11:14:33Z",
+          "localizedDescription": "积分流水加载失败时把服务端提示原文弹出来（如访问量过大暂不可用），不再只留一行「加载失败」",
+          "downloadURL": "https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.83.ipa",
+          "size": 282542,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.82",
           "date": "2026-12-31T09:49:27Z",
           "localizedDescription": "检查更新弹窗只留「立即更新」和「稍后」；在 GT Go 里「立即更新」→ GT Go 安装改为直接走 gtgo://install?url= 直链下载安装，并把 GT Go 渠道排在最前。",
@@ -369,7 +377,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.82",
+    "native": "2.9.83",
     "androidHelper": "2.9.73"
   },
   "platforms": {
@@ -394,7 +402,7 @@
       "build": 111,
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
-    "native": "2.9.82",
+    "native": "2.9.83",
     "androidHelper": {
       "version": "2.9.73",
       "versionCode": 2973,
