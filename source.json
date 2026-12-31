@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.91",
+          "date": "2026-12-31T13:30:48Z",
+          "localizedDescription": "新增定时巡检提醒（30 分钟/1 小时/2 小时/关，系统排程，App 不在前台也会响）、每日到期汇总（每天 8 点汇总今天到期头条数）与通知自检（查看授权状态、待发通知条数、最近排程时间）",
+          "downloadURL": "https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.91.ipa",
+          "size": 293757,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.90",
           "date": "2026-12-31T12:48:43Z",
           "localizedDescription": "反代统一改用 gh-proxy.com：去掉 cdn.gh-proxy.org 前缀，GT Go 安装直链、端口包/鸿蒙包地址、更新源探测前缀列表全部换成 gh-proxy.com",
@@ -433,7 +441,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.90",
+    "native": "2.9.91",
     "androidHelper": "2.9.73"
   },
   "platforms": {
@@ -458,7 +466,7 @@
       "build": 111,
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
-    "native": "2.9.90",
+    "native": "2.9.91",
     "androidHelper": {
       "version": "2.9.73",
       "versionCode": 2973,
