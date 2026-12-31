@@ -3,9 +3,9 @@
   "identifier": "com.daviddh.jsb.source",
   "subtitle": "记事本 · 苹果 / 安卓 / 鸿蒙",
   "description": "记事本全平台安装包的自建更新源。iOS 两个 App 可直接在 SideStore / AltStore 中添加本源安装与更新；安卓、鸿蒙的安装包地址记录在本文件的 platforms 字段里。",
-  "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
-  "headerURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/aux.png",
-  "website": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
+  "headerURL": "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/aux.png",
+  "website": "https://gh-proxy.com/https://github.com/DavidDengHui/jsb_update",
   "tintColor": "#1B6FF0",
   "featuredApps": [
     "com.fuzhou.news.notepad"
@@ -17,7 +17,7 @@
       "developerName": "DavidDengHui",
       "subtitle": "苹果版 1.1.1",
       "localizedDescription": "记事本 iOS 版：界面与操作和安卓版完全一致，零学习成本，原账号直接登录；内置完整网页资源，离线可用。",
-      "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
       "tintColor": "#E8443A",
       "category": "productivity",
       "versions": [
@@ -25,16 +25,16 @@
           "version": "1.1.1",
           "date": "2026-12-12T03:33:00+08:00",
           "localizedDescription": "版本号与安卓对齐为 1.1.1（111）。",
-          "downloadURL": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/ios/jsb_ios_v1.1.1.111.ipa",
+          "downloadURL": "https://gh-proxy.com/https://github.com/DavidDengHui/jsb_update/releases/download/ios/jsb_ios_v1.1.1.111.ipa",
           "size": 1731328,
           "minOSVersion": "15.0"
         }
       ],
       "screenshots": [
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-1.jpg",
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-2.jpg",
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-3.jpg",
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-4.jpg"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-1.jpg",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-2.jpg",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-3.jpg",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-4.jpg"
       ]
     },
     {
@@ -43,10 +43,18 @@
       "developerName": "DavidDengHui",
       "subtitle": "头条列表与数据统计",
       "localizedDescription": "记事本的原生辅助工具：头条列表与筛选、一键分享、数据统计与队内排行；检查更新可直接调起 SideStore 安装。截图依次为头条、统计、我的、筛选面板、设置。",
-      "iconURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/aux.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/aux.png",
       "tintColor": "#1B6FF0",
       "category": "productivity",
       "versions": [
+        {
+          "version": "2.9.90",
+          "date": "2026-12-31T12:48:43Z",
+          "localizedDescription": "反代统一改用 gh-proxy.com：去掉 cdn.gh-proxy.org 前缀，GT Go 安装直链、端口包/鸿蒙包地址、更新源探测前缀列表全部换成 gh-proxy.com",
+          "downloadURL": "https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.90.ipa",
+          "size": 290496,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.9.89",
           "date": "2026-12-31T12:40:36Z",
@@ -413,11 +421,11 @@
         }
       ],
       "screenshots": [
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-1-toutiao.jpg",
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-2-tongji.jpg",
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-3-wode.jpg",
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-4-shaixuan.jpg",
-        "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-5-settings.jpg"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-1-toutiao.jpg",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-2-tongji.jpg",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-3-wode.jpg",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-4-shaixuan.jpg",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/aux-5-settings.jpg"
       ]
     }
   ],
@@ -425,7 +433,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.89",
+    "native": "2.9.90",
     "androidHelper": "2.9.73"
   },
   "platforms": {
@@ -433,7 +441,7 @@
       "version": "1.1.1",
       "versionCode": 111,
       "file": "jsb_v1.1.1.111.20260703092112_release_signed_20260704_011317.apk",
-      "url": "https://cdn.gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/android/jsb_v1.1.1.111.20260703092112_release_signed_20260704_011317.apk"
+      "url": "https://gh-proxy.com/https://github.com/DavidDengHui/jsb_update/releases/download/android/jsb_v1.1.1.111.20260703092112_release_signed_20260704_011317.apk"
     },
     "harmony": {
       "version": "1.0.3",
@@ -450,7 +458,7 @@
       "build": 111,
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
-    "native": "2.9.89",
+    "native": "2.9.90",
     "androidHelper": {
       "version": "2.9.73",
       "versionCode": 2973,
@@ -476,10 +484,10 @@
       "title": "记事本助手上线通知",
       "identifier": "v2-9-27",
       "caption": "原生版记事本助手正式上线：三页本地渲染，点开就有内容。",
-      "body": "<div class=\"nb-lead\">原生版记事本助手今天上线。头条、统计、我的三页全部在本地渲染，<b>点开就有内容</b>，不再等网页加载。</div><div class=\"nb-h2\">头条</div><div class=\"nb-item\">全部、评论、点赞、分享四类筛选，支持搜索标题、复制链接；<b>一键分享可随时取消</b>。</div><div class=\"nb-h2\">统计</div><div class=\"nb-item\">累计积分、全站人数、全站排名、中队排名、头条完成率、今日战报与计数分类。</div><div class=\"nb-h2\">我的</div><div class=\"nb-item\">消息通知、我的反馈、到期提醒，并带清理缓存。</div><div class=\"nb-h2\">安装</div><div class=\"nb-item\">在本更新源找到「记事本助手」，点获取安装；首次打开允许相册权限即可使用。</div><div class=\"nb-h2\">提醒</div><div class=\"nb-item\">正文与公告里的图片首次打开先显示占位，缓存后直接出图；需要清理时到「设置 → 清除缓存」。</div><div class=\"nb-item\">下方为实际界面截图，点开可放大查看。</div><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/news-ui.jpg\">",
+      "body": "<div class=\"nb-lead\">原生版记事本助手今天上线。头条、统计、我的三页全部在本地渲染，<b>点开就有内容</b>，不再等网页加载。</div><div class=\"nb-h2\">头条</div><div class=\"nb-item\">全部、评论、点赞、分享四类筛选，支持搜索标题、复制链接；<b>一键分享可随时取消</b>。</div><div class=\"nb-h2\">统计</div><div class=\"nb-item\">累计积分、全站人数、全站排名、中队排名、头条完成率、今日战报与计数分类。</div><div class=\"nb-h2\">我的</div><div class=\"nb-item\">消息通知、我的反馈、到期提醒，并带清理缓存。</div><div class=\"nb-h2\">安装</div><div class=\"nb-item\">在本更新源找到「记事本助手」，点获取安装；首次打开允许相册权限即可使用。</div><div class=\"nb-h2\">提醒</div><div class=\"nb-item\">正文与公告里的图片首次打开先显示占位，缓存后直接出图；需要清理时到「设置 → 清除缓存」。</div><div class=\"nb-item\">下方为实际界面截图，点开可放大查看。</div><img src=\"https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/news-ui.jpg\">",
       "date": "2026-12-12T18:40:00+08:00",
       "tintColor": "#1B6FF0",
-      "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news-16x9.png",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/news-16x9.png",
       "notify": true,
       "appID": "com.fuzhou.news.notepad.native"
     },
@@ -487,10 +495,10 @@
       "title": "苹果版上线通知",
       "identifier": "v1-1-1",
       "caption": "记事本苹果版 1.1.1 已上线：界面与安卓一致，断网也能打开。",
-      "body": "<div class=\"nb-lead\">记事本苹果版 1.1.1 侧载包已上线。界面与操作和安卓版完全一致，网页资源全部内置，<b>断网也能打开</b>。</div><div class=\"nb-h2\">与安卓一致</div><div class=\"nb-item\">登录页、首页列表、菜单层级、按钮位置都是同一套；两种登录方式的切换入口、验证码按钮、协议与隐私入口位置都没变。用原账号登录即可继续使用。</div><div class=\"nb-h2\">适合谁</div><div class=\"nb-item\">iPhone 与 iPad（iOS 15 及以上），已装好 SideStore、LiveContainer 或 AltStore 的用户。</div><div class=\"nb-item\">安卓与鸿蒙用户无需关注本条，继续用各自的版本。</div><div class=\"nb-h2\">四步装好</div><div class=\"nb-item\">① 在本更新源找到「记事本」，点获取下载 ipa。</div><div class=\"nb-item\">② 在 SideStore / LiveContainer / AltStore 里选择该 ipa 安装，弹窗点「安装」，等桌面出现图标。</div><div class=\"nb-item\">③ 首次打开若提示无法验证，到「设置 → 通用 → VPN 与设备管理」信任描述文件。</div><div class=\"nb-item\">④ 用原账号登录，数据与安卓、鸿蒙保持一致。</div><div class=\"nb-h2\">升级与签名</div><div class=\"nb-item\">覆盖安装会保留登录状态；提示签名过期时用 SideStore 刷新签名即可，<b>不必卸载重装</b>。</div><img src=\"https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-ui.jpg\">",
+      "body": "<div class=\"nb-lead\">记事本苹果版 1.1.1 侧载包已上线。界面与操作和安卓版完全一致，网页资源全部内置，<b>断网也能打开</b>。</div><div class=\"nb-h2\">与安卓一致</div><div class=\"nb-item\">登录页、首页列表、菜单层级、按钮位置都是同一套；两种登录方式的切换入口、验证码按钮、协议与隐私入口位置都没变。用原账号登录即可继续使用。</div><div class=\"nb-h2\">适合谁</div><div class=\"nb-item\">iPhone 与 iPad（iOS 15 及以上），已装好 SideStore、LiveContainer 或 AltStore 的用户。</div><div class=\"nb-item\">安卓与鸿蒙用户无需关注本条，继续用各自的版本。</div><div class=\"nb-h2\">四步装好</div><div class=\"nb-item\">① 在本更新源找到「记事本」，点获取下载 ipa。</div><div class=\"nb-item\">② 在 SideStore / LiveContainer / AltStore 里选择该 ipa 安装，弹窗点「安装」，等桌面出现图标。</div><div class=\"nb-item\">③ 首次打开若提示无法验证，到「设置 → 通用 → VPN 与设备管理」信任描述文件。</div><div class=\"nb-item\">④ 用原账号登录，数据与安卓、鸿蒙保持一致。</div><div class=\"nb-h2\">升级与签名</div><div class=\"nb-item\">覆盖安装会保留登录状态；提示签名过期时用 SideStore 刷新签名即可，<b>不必卸载重装</b>。</div><img src=\"https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/screenshots/notepad-ui.jpg\">",
       "date": "2026-12-11T09:00:00+08:00",
       "tintColor": "#E8443A",
-      "imageURL": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/DavidDengHui/jsb_update/main/icons/notepad.png",
       "notify": false,
       "appID": "com.fuzhou.news.notepad"
     }
