@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.77",
+          "date": "2026-12-31T16:05:00+08:00",
+          "localizedDescription": "队内积分排行改为按积分从高到低排序：原来直接照接口返回顺序排列，名次用行号生成，导致分高的人排到后面；账号详情里的「第 N 名」也统一按同一份排序计算。",
+          "downloadURL": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.77.ipa",
+          "size": 279676,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.76",
           "date": "2026-12-29T21:24:00+08:00",
           "localizedDescription": "修正上传截图长按菜单：评论、点赞始终可选，任务未要求的类型标注「（本条未要求）」；分享 / 评中评 / 评中赞仍按头条要求出现。",
@@ -321,7 +329,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.76",
+    "native": "2.9.77",
     "androidHelper": "2.9.73"
   },
   "platforms": {
@@ -347,10 +355,10 @@
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
     "native": {
-      "version": "2.9.76",
-      "file": "jsb_ios_native_v2.9.76.ipa",
-      "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.76.ipa",
-      "size": 279348
+      "version": "2.9.77",
+      "file": "jsb_ios_native_v2.9.77.ipa",
+      "url": "https://gh-proxy.org/https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.77.ipa",
+      "size": 279676
     },
     "androidHelper": {
       "version": "2.9.73",
