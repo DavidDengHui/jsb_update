@@ -48,6 +48,14 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "2.9.89",
+          "date": "2026-12-31T12:40:36Z",
+          "localizedDescription": "「阅读原文」恢复成直接交给对应 App 打开（微博链接就跳微博 App），不再在应用内套浏览器；应用内浏览器改成长按「阅读原文」的备选项，同时保留了链接清洗与复制链接",
+          "downloadURL": "https://github.com/DavidDengHui/jsb_update/releases/download/native/jsb_ios_native_v2.9.89.ipa",
+          "size": 290474,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.9.88",
           "date": "2026-12-31T12:39:51Z",
           "localizedDescription": "修 GT Go 安装又失灵：发给 GT Go 的直链改成走反代（GitHub 直连实测 7–80KB/s 抖动，289KB 的包能拖到 40 秒，宿主会当无效直链）；openURL 按 success 判断宿主是否接住深链，没接住就复制直链并转侧载页，不再谎报已交给 GT Go",
@@ -417,7 +425,7 @@
     "android": "1.1.1 (111)",
     "harmony": "1.0.1 (1000101)",
     "ios": "1.1.1 (111)",
-    "native": "2.9.88",
+    "native": "2.9.89",
     "androidHelper": "2.9.73"
   },
   "platforms": {
@@ -442,7 +450,7 @@
       "build": 111,
       "file": "jsb_ios_v1.1.1.111.ipa"
     },
-    "native": "2.9.88",
+    "native": "2.9.89",
     "androidHelper": {
       "version": "2.9.73",
       "versionCode": 2973,
